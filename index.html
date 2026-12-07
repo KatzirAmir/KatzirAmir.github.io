@@ -133,13 +133,30 @@
 
   .identity {
    display: flex;
-   align-items: center;
-   gap: 1.15rem;
+   align-items: flex-start;
+   gap: 1.25rem;
    padding: 2.75rem 0 0.25rem;
   }
-  .identity .avatar, .about-intro .avatar {
+  .identity .avatar {
+   width: 7.25rem; height: 7.25rem;
+   border-radius: 1rem;
+  }
+  .about-intro .avatar {
    width: 5.4rem; height: 5.4rem;
    border-radius: 0.85rem;
+  }
+  .tagline {
+   margin: 0.45rem 0 0;
+   color: var(--muted);
+   font-size: 1.02rem;
+   line-height: 1.4;
+  }
+  .blurb {
+   margin: 0.75rem 0 0;
+   max-width: 38rem;
+   color: var(--ink);
+   font-size: 1.05rem;
+   line-height: 1.55;
   }
   .identity h1, .about-intro h1, .hero h1, #reader-title, .section-title {
    font-family: var(--serif);
@@ -415,7 +432,7 @@
   }
   .haplo-grid { grid-template-columns: 1fr 1fr; margin-bottom: 2rem; }
   .trait-grid { grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); }
-  .exam-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 1.6rem; }
+  .exam-grid { grid-template-columns: repeat(auto-fit, minmax(12rem, 18rem)); margin-bottom: 1.6rem; }
   .stack { margin-bottom: 1.7rem; }
   .trait-chip {
    text-align: left;
@@ -657,7 +674,8 @@
       <img class="avatar" src="https://github.com/KatzirAmir.png" alt="Amir Katzir" width="86" height="86">
       <div>
        <h1>Amir Katzir</h1>
-       <p class="role">Actuarial Analyst @ Next Insurance<br>Statistics @ UC Berkeley</p>
+       <p class="tagline">Analytics Engineer * Statistics Enthusiast * Cal '25</p>
+       <p class="blurb">I'm Amir Katzir. I majored in Statistics at UC Berkeley, started as an actuary, pivoted to analytics engineering, and occasionally write blog posts.</p>
       </div>
      </div>
      <div class="writing-head">
@@ -780,7 +798,7 @@
      <div class="about-copy">
       <div class="kicker">About</div>
       <h1>Amir Katzir</h1>
-      <p class="role">Actuarial Analyst @ Next Insurance<br><span style="font-weight:500">Statistics @ UC Berkeley</span></p>
+      <p class="tagline">Analytics Engineer * Statistics Enthusiast * Cal '25</p>
       <p class="bio">Gunn → Foothill dual enrollment → Berkeley transfer. I help Bay Area families map UC paths the same way I planned mine: free 15-minute intro, then optional working sessions.</p>
       <div class="inline-links">
        <a href="https://www.linkedin.com/in/amir-katzir" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -884,7 +902,6 @@
          <div class="exam-grid">
           <div class="exam"><strong>Exam P</strong><span>Passed May 2024</span></div>
           <div class="exam"><strong>Exam FM</strong><span>Passed Oct 2025</span></div>
-          <div class="exam"><strong>Exam MAS-I</strong><span>Sitting May 2026</span></div>
          </div>
         </div>
 
@@ -892,8 +909,14 @@
          <div class="kicker subhead">Work experience</div>
          <div class="job">
           <div class="job-top">
+           <h3>Analytics Engineer · ERGO NEXT</h3>
+           <span>Sep 2026 – Present</span>
+          </div>
+         </div>
+         <div class="job">
+          <div class="job-top">
            <h3>Actuarial Analyst · Next Insurance</h3>
-           <span>Oct 2025 – Present</span>
+           <span>Oct 2025 – Sep 2026</span>
           </div>
           <p class="where">Palo Alto, CA</p>
           <ul>
