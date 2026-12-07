@@ -5,844 +5,1028 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
  <title>Amir Katzir - Blog &amp; College Consulting</title>
  <meta name="description" content="Amir Katzir's blog, and College Consulting for Bay Area high school students. UC strategy, dual enrollment, TAG.">
- <meta name="theme-color" content="#0f172a">
+ <meta name="theme-color" content="#f3efe8">
  <link rel="preconnect" href="https://fonts.googleapis.com">
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
- <!-- UI: Inter · Reader body: Source Serif 4 (Substack-like classic serif) -->
- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📝%3C/text%3E%3C/svg%3E">
- <!-- Tailwind browser build (production sites should prefer a built CSS; kept for this static setup) -->
- <script src="https://cdn.tailwindcss.com"></script>
- <script>
- tailwind.config = {
- darkMode: 'class',
- theme: {
- extend: {
- fontFamily: {
- sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
- display: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
- serif: ['"Source Serif 4"', 'Georgia', 'Cambria', 'Times New Roman', 'Times', 'serif'],
- },
- boxShadow: {
- soft: '0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.06)',
- lift: '0 12px 40px -12px rgba(15,23,42,0.18)',
- }
- }
- }
- };
- </script>
  <style>
- :root {
- --surface: #f8fafc;
- --card: #ffffff;
- --ink: #0f172a;
- --muted: #64748b;
- --line: #e2e8f0;
- --accent: #0284c7;
- }
- .dark {
- --surface: #020617;
- --card: #0f172a;
- --ink: #f1f5f9;
- --muted: #94a3b8;
- --line: #1e293b;
- --accent: #38bdf8;
- }
- html { scroll-behavior: smooth; }
- body {
- font-family: Inter, ui-sans-serif, system-ui, sans-serif;
- background: var(--surface);
- color: var(--ink);
- -webkit-font-smoothing: antialiased;
- overflow-x: hidden;
- }
- .font-display { font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: -0.03em; }
- .nav-link { color: var(--muted); transition: color 0.15s ease; }
- .nav-link:hover, .nav-link.nav-active { color: var(--ink); }
- .nav-link.nav-active { font-weight: 600; }
- .card {
- background: var(--card);
- border: 1px solid var(--line);
- box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.05);
- transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
- }
- .card-hover:hover {
- transform: translateY(-2px);
- box-shadow: 0 12px 40px -12px rgba(15,23,42,0.16);
- border-color: rgba(2, 132, 199, 0.35);
- }
- @media (hover: none) {
- .card-hover:hover { transform: none; }
- }
- .btn-primary {
- background: linear-gradient(180deg, #0ea5e9 0%, #0284c7 100%);
- color: #fff;
- font-weight: 600;
- box-shadow: 0 1px 0 rgba(255,255,255,0.2) inset, 0 8px 20px -8px rgba(2,132,199,0.7);
- transition: filter 0.15s ease;
- }
- .btn-primary:hover { filter: brightness(1.05); }
- .btn-secondary {
- background: var(--card);
- border: 1px solid var(--line);
- color: var(--ink);
- font-weight: 600;
- transition: border-color 0.15s ease, background 0.15s ease;
- }
- .btn-secondary:hover { border-color: rgba(2,132,199,0.45); background: rgba(14,165,233,0.08); }
- .section-label {
- font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
- font-weight: 600; color: #0284c7;
- }
- .dark .section-label { color: #38bdf8; }
- .input-field {
- background: var(--card); border: 1px solid var(--line); color: var(--ink);
- border-radius: 0.9rem; width: 100%;
- }
- .input-field:focus {
- outline: none; border-color: #38bdf8;
- box-shadow: 0 0 0 3px rgba(14,165,233,0.18);
- }
- /* Reading experience (guides + posts): Substack-like classic serif */
- .prose-custom {
- font-family: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times, serif;
- font-optical-sizing: auto;
- line-height: 1.75;
- font-size: 1.125rem;
- color: #1e293b;
- word-wrap: break-word;
- max-width: 42rem;
- margin-left: auto;
- margin-right: auto;
- }
- .dark .prose-custom { color: #e2e8f0; }
- .prose-custom h1, .prose-custom h2, .prose-custom h3 {
- font-family: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times, serif;
- font-weight: 700;
- letter-spacing: -0.01em;
- color: var(--ink);
- margin-top: 1.75em;
- margin-bottom: 0.55em;
- line-height: 1.3;
- }
- .prose-custom h1 { font-size: 1.85rem; margin-top: 0; font-weight: 700; }
- .prose-custom h2 { font-size: 1.4rem; margin-top: 2em; text-align: left; font-weight: 700; }
- .prose-custom h3 { font-size: 1.2rem; font-weight: 600; }
- .prose-custom p { margin-bottom: 1.15em; }
- /* Reader chrome title stays UI font; body is serif above */
- #reader-title {
- font-family: Inter, ui-sans-serif, system-ui, sans-serif;
- }
- .prose-custom th, .prose-custom td {
- font-family: Inter, ui-sans-serif, system-ui, sans-serif;
- font-size: 0.95rem;
- }
- .prose-custom a { color: #0284c7; text-decoration: underline; text-underline-offset: 3px; }
- .dark .prose-custom a { color: #38bdf8; }
- .prose-custom ul, .prose-custom ol { margin: 0.9em 0 1.1em 1.2em; }
- .prose-custom li { margin-bottom: 0.35em; }
- .prose-custom table {
- width: 100%;
- max-width: 100%;
- margin: 1.75em auto;
- border-collapse: collapse;
- font-size: 0.95rem;
- display: table;
- }
- .prose-custom th, .prose-custom td {
- border: 1px solid var(--line);
- padding: 0.65rem 0.9rem;
- text-align: left;
- }
- .prose-custom th {
- background: rgba(148,163,184,0.12);
- font-weight: 600;
- text-align: center;
- }
- .prose-custom td:first-child { font-weight: 600; }
- @media (max-width: 640px) {
- .prose-custom table {
- display: block;
- overflow-x: auto;
- -webkit-overflow-scrolling: touch;
- max-width: 100%;
- }
- }
- .prose-custom blockquote {
- border-left: 3px solid #0284c7; padding-left: 1rem; margin: 1.25em 0;
- color: #64748b; font-style: italic;
- }
- .prose-custom strong { color: var(--ink); font-weight: 600; }
- .prose-custom hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
- .prose-custom img {
- max-width: 100%;
- height: auto;
- border-radius: 0.75rem;
- border: 1px solid var(--line);
- margin: 1.25em 0 1.75em;
- background: #fff;
- box-shadow: 0 1px 2px rgb(15 23 42 / 0.04);
- }
- .dark .prose-custom img {
- background: #0f172a;
- border-color: #334155;
- }
- .prose-custom code {
- font-size: 0.88em; background: rgba(148,163,184,0.15);
- padding: 0.12em 0.35em; border-radius: 0.3rem;
- }
- .fade-in { animation: fadeIn 0.25s ease both; }
- @keyframes fadeIn {
- from { opacity: 0; transform: translateY(5px); }
- to { opacity: 1; transform: none; }
- }
- .calendly-frame {
- min-height: 700px; width: 100%; border: 0; border-radius: 1rem;
- }
- @media (max-width: 640px) {
- .calendly-frame { min-height: 920px; }
- }
- .resume-rule { border-color: var(--line); }
- button, a { -webkit-tap-highlight-color: transparent; }
+  :root {
+   --bg: #f3efe8;
+   --paper: #fbf8f3;
+   --ink: #1c1915;
+   --muted: #5e574e;
+   --faint: #8a8176;
+   --line: #e3dcd0;
+   --accent: #234237;
+   --accent-ink: #f7f3ec;
+   --measure: 48rem;
+   --page: 72rem;
+   --serif: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times, serif;
+   --sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  }
+  .dark {
+   --bg: #141311;
+   --paper: #1d1b18;
+   --ink: #f4efe6;
+   --muted: #c4b8aa;
+   --faint: #9a8e80;
+   --line: #322e28;
+   --accent: #d9c4a4;
+   --accent-ink: #1c1915;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+   margin: 0;
+   min-height: 100vh;
+   font-family: var(--sans);
+   font-size: 1rem;
+   background: var(--bg);
+   color: var(--ink);
+   -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  a { color: var(--accent); }
+  .hidden { display: none !important; }
+  .skip {
+   position: absolute; left: 1rem; top: -4rem;
+   background: var(--ink); color: var(--bg);
+   padding: 0.4rem 0.7rem; z-index: 80;
+  }
+  .skip:focus { top: 0.5rem; }
 
- /* iOS-style segment control */
- .segment-track {
- display: grid;
- grid-template-columns: 1fr 1fr;
- gap: 4px;
- padding: 4px;
- border-radius: 14px;
- background: rgba(148, 163, 184, 0.18);
- border: 1px solid var(--line);
- max-width: 22rem;
- margin: 0 auto;
- position: relative;
- }
- .dark .segment-track { background: rgba(30, 41, 59, 0.9); }
- .segment-btn {
- position: relative;
- z-index: 1;
- border: 0;
- background: transparent;
- padding: 0.65rem 0.5rem;
- border-radius: 11px;
- font-size: 0.9rem;
- font-weight: 600;
- color: var(--muted);
- transition: color 0.2s ease;
- }
- .segment-btn.is-active { color: var(--ink); }
- .segment-pill {
- position: absolute;
- top: 4px; bottom: 4px; left: 4px;
- width: calc(50% - 4px);
- border-radius: 11px;
- background: var(--card);
- box-shadow: 0 1px 3px rgba(15,23,42,0.12), 0 4px 12px rgba(15,23,42,0.06);
- transition: transform 0.28s cubic-bezier(0.32, 0.72, 0, 1);
- z-index: 0;
- }
- .segment-pill.on-resume { transform: translateX(100%); }
+  .site-header {
+   position: sticky; top: 0; z-index: 50;
+   background: color-mix(in srgb, var(--bg) 90%, transparent);
+   backdrop-filter: blur(14px);
+   border-bottom: 1px solid var(--line);
+  }
+  .bar, .page, .footer-inner {
+   width: min(var(--page), calc(100% - 2.5rem));
+   margin-inline: auto;
+  }
+  .bar {
+   min-height: 3.6rem;
+   display: flex;
+   align-items: center;
+   gap: 1rem;
+  }
+  .brand {
+   display: flex; align-items: center; gap: 0.65rem;
+   background: none; border: 0; padding: 0;
+   font-family: var(--serif);
+   font-weight: 600;
+   font-size: 1.15rem;
+   letter-spacing: -0.02em;
+   color: var(--ink);
+   min-width: 0;
+  }
+  .brand img, .avatar {
+   width: 1.85rem; height: 1.85rem;
+   border-radius: 999px;
+   object-fit: cover;
+   flex: none;
+   background: var(--line);
+  }
+  .brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .desktop-nav { display: none; align-items: center; gap: 0.15rem; }
+  .nav-link {
+   background: none; border: 0;
+   color: var(--muted);
+   font-size: 0.92rem;
+   font-weight: 500;
+   padding: 0.45rem 0.7rem;
+   box-shadow: inset 0 -1px 0 transparent;
+  }
+  .nav-link:hover { color: var(--ink); }
+  .nav-link.nav-active { color: var(--ink); box-shadow: inset 0 -1px 0 var(--ink); }
+  .bar-tools { display: flex; align-items: center; gap: 0.4rem; margin-left: auto; }
+  .icon-btn, .menu-btn {
+   display: inline-flex; align-items: center; justify-content: center;
+   height: 2.25rem;
+   background: transparent;
+   border: 1px solid var(--line);
+   color: var(--muted);
+   border-radius: 999px;
+  }
+  .icon-btn { width: 2.25rem; }
+  .menu-btn { gap: 0.35rem; padding: 0 0.7rem; font-size: 0.85rem; font-weight: 500; }
+  .menu-btn svg { width: 1rem; height: 1rem; }
 
- .about-panels {
- display: block;
- width: 100%;
- }
- .about-panel {
- display: none;
- width: 100%;
- }
- .about-panel.is-active {
- display: block;
- animation: aboutFade 0.22s ease both;
- }
- @keyframes aboutFade {
- from { opacity: 0; transform: translateY(4px); }
- to { opacity: 1; transform: none; }
- }
- .about-swipe-wrap {
- overflow: visible;
- touch-action: pan-y;
- border-radius: 1.25rem;
- }
+  .page { padding: 0.5rem 0 4.5rem; }
+  .measure {
+   width: min(var(--measure), 100%);
+   margin-inline: auto;
+  }
+  .kicker {
+   font-size: 0.72rem;
+   letter-spacing: 0.14em;
+   text-transform: uppercase;
+   font-weight: 600;
+   color: var(--accent);
+  }
+  .serif { font-family: var(--serif); letter-spacing: -0.03em; font-weight: 600; }
 
- .trait-chip {
- cursor: pointer;
- text-align: left;
- transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
- }
- .trait-chip:hover, .trait-chip.is-open {
- border-color: rgba(2, 132, 199, 0.45);
- box-shadow: 0 8px 24px -12px rgba(2, 132, 199, 0.35);
- }
- .trait-chip.is-open { transform: translateY(-1px); }
- .trait-detail {
- display: none;
- margin-top: 0.5rem;
- font-size: 0.8rem;
- color: var(--muted);
- line-height: 1.45;
- }
- .trait-chip.is-open .trait-detail { display: block; }
+  .identity {
+   display: flex;
+   align-items: flex-start;
+   gap: 1.25rem;
+   padding: 2.75rem 0 0.25rem;
+  }
+  .identity .avatar {
+   width: 7.25rem; height: 7.25rem;
+   border-radius: 1rem;
+  }
+  .about-intro .avatar {
+   width: 5.4rem; height: 5.4rem;
+   border-radius: 0.85rem;
+  }
+  .tagline {
+   margin: 0.45rem 0 0;
+   color: var(--muted);
+   font-size: 1.02rem;
+   line-height: 1.4;
+  }
+  .blurb {
+   margin: 0.75rem 0 0;
+   max-width: 38rem;
+   color: var(--ink);
+   font-size: 1.05rem;
+   line-height: 1.55;
+  }
+  .identity h1, .about-intro h1, .hero h1, #reader-title, .section-title {
+   font-family: var(--serif);
+   font-weight: 600;
+   letter-spacing: -0.03em;
+   line-height: 1.08;
+   margin: 0;
+  }
+  .identity h1 { font-size: clamp(2rem, 4vw, 2.7rem); }
+  .role {
+   margin: 0.4rem 0 0;
+   color: var(--muted);
+   font-size: 1.02rem;
+   line-height: 1.45;
+  }
+  .writing-head { margin: 2.4rem 0 1.15rem; }
+  .writing-head h2 {
+   font-family: var(--serif);
+   font-size: 1.85rem;
+   font-weight: 600;
+   letter-spacing: -0.03em;
+   margin: 0;
+  }
+  .dek { margin: 0.45rem 0 0; color: var(--muted); font-size: 1.05rem; line-height: 1.55; }
 
- .haplo-ring {
- width: 7.5rem; height: 7.5rem;
- border-radius: 9999px;
- display: flex; align-items: center; justify-content: center;
- flex-direction: column;
- background: conic-gradient(from 210deg, #0ea5e9, #6366f1, #a855f7, #0ea5e9);
- padding: 3px;
- }
- .haplo-ring-inner {
- width: 100%; height: 100%;
- border-radius: 9999px;
- background: var(--card);
- display: flex; align-items: center; justify-content: center;
- flex-direction: column;
- text-align: center;
- padding: 0.5rem;
- }
- .ancestry-bar {
- height: 0.65rem;
- border-radius: 9999px;
- background: linear-gradient(90deg, #6366f1 0%, #6366f1 99.5%, #94a3b8 99.5%, #94a3b8 100%);
- overflow: hidden;
- }
- .dna-dot {
- width: 0.45rem; height: 0.45rem; border-radius: 9999px;
- background: #0ea5e9;
- box-shadow: 0 0 0 3px rgba(14,165,233,0.15);
- }
+  .filters {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 0.65rem 1rem;
+   align-items: center;
+   margin-bottom: 0.35rem;
+  }
+  .search-input {
+   flex: 1 1 14rem;
+   min-width: 0;
+   background: transparent;
+   border: 0;
+   border-bottom: 1px solid var(--line);
+   border-radius: 0;
+   padding: 0.55rem 0;
+   color: var(--ink);
+  }
+  .search-input:focus { outline: none; border-bottom-color: var(--accent); }
+  #tag-filters { display: flex; flex-wrap: wrap; gap: 0.55rem 0.9rem; align-items: center; }
+  .tag-btn {
+   background: none; border: 0;
+   border-bottom: 1px solid transparent;
+   padding: 0.15rem 0;
+   font-size: 0.82rem;
+   font-weight: 500;
+   color: var(--muted);
+  }
+  .tag-btn.is-on { color: var(--ink); border-bottom-color: var(--accent); }
+  .post-list { margin-top: 0.4rem; }
+  .post-row {
+   display: block;
+   width: 100%;
+   text-align: left;
+   background: none;
+   border: 0;
+   border-top: 1px solid var(--line);
+   padding: 1.25rem 0 1.35rem;
+  }
+  .post-row:last-child { border-bottom: 1px solid var(--line); }
+  .post-kicker { margin-bottom: 0.35rem; }
+  .post-row h3 {
+   font-family: var(--serif);
+   font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+   font-weight: 600;
+   letter-spacing: -0.025em;
+   line-height: 1.2;
+   margin: 0 0 0.4rem;
+   transition: color 0.15s ease;
+  }
+  .post-row:hover h3, .post-row:focus-visible h3 { color: var(--accent); }
+  .post-row p {
+   margin: 0;
+   max-width: none;
+   font-size: 1.0625rem;
+   line-height: 1.55;
+   color: var(--muted);
+  }
+  .post-meta {
+   display: flex; flex-wrap: wrap; gap: 0.4rem;
+   margin-top: 0.7rem;
+   font-size: 0.82rem;
+   color: var(--faint);
+  }
+  .empty { margin-top: 1.5rem; color: var(--muted); font-size: 0.92rem; }
+
+  .hero { padding: 3.2rem 0 0.4rem; max-width: 46rem; }
+  .hero h1 { font-size: clamp(2.15rem, 4.6vw, 3.2rem); }
+  .hero .dek { font-size: 1.08rem; max-width: 42rem; }
+  .facts {
+   display: flex; flex-wrap: wrap;
+   margin: 1.15rem 0 0;
+   padding: 0;
+   list-style: none;
+   color: var(--muted);
+   font-size: 0.92rem;
+  }
+  .facts li:not(:last-child)::after {
+   content: "·";
+   margin: 0 0.55rem;
+   color: var(--faint);
+  }
+  .btn-primary, .btn-secondary {
+   display: inline-flex; align-items: center; justify-content: center;
+   text-decoration: none;
+   font-weight: 600;
+   font-size: 0.92rem;
+   border-radius: 0.45rem;
+   padding: 0.72rem 1.05rem;
+  }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent); }
+  .btn-primary:hover { filter: brightness(1.08); }
+  .btn-secondary { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+  .hero-actions { margin-top: 1.4rem; }
+
+  .steps {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 1.5rem 2rem;
+   margin: 2.4rem 0 3.2rem;
+   padding-top: 1.4rem;
+   border-top: 1px solid var(--line);
+  }
+  .step-num {
+   font-family: var(--serif);
+   font-size: 1.35rem;
+   color: var(--accent);
+   font-weight: 600;
+  }
+  .step h3 { margin: 0.25rem 0 0.35rem; font-size: 1.02rem; font-weight: 600; }
+  .step p { margin: 0; color: var(--muted); font-size: 0.98rem; line-height: 1.5; }
+
+  .block { margin: 0 0 3.2rem; }
+  .section-title { font-size: clamp(1.8rem, 3vw, 2.3rem); }
+  .block .dek { max-width: 44rem; margin-bottom: 1.1rem; }
+  .guide-grid {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   column-gap: 2.5rem;
+  }
+  .guide-card {
+   display: block;
+   width: 100%;
+   text-align: left;
+   background: none;
+   border: 0;
+   border-top: 1px solid var(--line);
+   padding: 1.05rem 0 1.15rem;
+  }
+  .guide-title {
+   font-family: var(--serif);
+   font-size: 1.35rem;
+   font-weight: 600;
+   letter-spacing: -0.02em;
+   margin-top: 0.2rem;
+  }
+  .guide-card:hover .guide-title { color: var(--accent); }
+  .guide-summary { margin-top: 0.3rem; color: var(--muted); font-size: 0.98rem; line-height: 1.45; }
+  .guide-more { margin-top: 0.45rem; font-size: 0.82rem; font-weight: 600; color: var(--accent); }
+
+  .work {
+   display: grid;
+   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+   gap: 2rem;
+   align-items: center;
+   padding-top: 0.4rem;
+  }
+  .work h3 { font-family: var(--serif); font-size: 1.7rem; font-weight: 600; letter-spacing: -0.02em; margin: 0.3rem 0 0.6rem; }
+  .work p, .work li { color: var(--muted); font-size: 0.98rem; line-height: 1.5; }
+  .work ul { margin: 0 0 1.1rem; padding-left: 1.15rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .shot {
+   background: none; border: 0; padding: 0; text-align: center; width: 100%;
+  }
+  .shot img {
+   width: 100%;
+   border: 1px solid var(--line);
+   background: #fff;
+   border-radius: 0.4rem;
+  }
+  .shot span { display: block; margin-top: 0.45rem; font-size: 0.78rem; color: var(--faint); }
+
+  .book-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
+  .book-card { border: 1px solid var(--line); background: var(--paper); border-radius: 0.7rem; overflow: hidden; }
+  .book-head {
+   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.8rem;
+   align-items: flex-end;
+   padding: 1.15rem 1.2rem;
+   border-bottom: 1px solid var(--line);
+  }
+  .book-head h3 { margin: 0.2rem 0 0; font-size: 1.25rem; }
+  .book-head p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
+  .book-frame { padding: 0.4rem; background: color-mix(in srgb, var(--bg) 65%, var(--paper)); }
+  .book-frame iframe { width: 100%; border: 0; background: #fff; border-radius: 0.4rem; min-height: 1100px; }
+  .calendly-frame { min-height: 700px; }
+
+  .about-intro {
+   display: flex; gap: 1.4rem; align-items: flex-start;
+   padding: 2.8rem 0 1.6rem;
+  }
+  .about-intro h1 { font-size: clamp(2.1rem, 4vw, 2.9rem); }
+  .about-copy { min-width: 0; flex: 1; }
+  .bio {
+   margin: 0.85rem 0 0;
+   max-width: 46rem;
+   color: var(--muted);
+   font-size: 1.05rem;
+   line-height: 1.6;
+  }
+  .inline-links { display: flex; flex-wrap: wrap; gap: 0.9rem 1.15rem; margin-top: 0.9rem; font-size: 0.95rem; }
+  .inline-links button { background: none; border: 0; padding: 0; color: var(--accent); font-weight: 600; }
+
+  .segment-track {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 4px;
+   padding: 4px;
+   border-radius: 12px;
+   background: color-mix(in srgb, var(--line) 70%, transparent);
+   border: 1px solid var(--line);
+   max-width: 18rem;
+   position: relative;
+   margin-bottom: 0.4rem;
+  }
+  .segment-btn {
+   position: relative; z-index: 1;
+   border: 0; background: transparent;
+   padding: 0.55rem 0.4rem;
+   border-radius: 9px;
+   font-size: 0.88rem;
+   font-weight: 600;
+   color: var(--muted);
+  }
+  .segment-btn.is-active { color: var(--ink); }
+  .segment-pill {
+   position: absolute;
+   top: 4px; bottom: 4px; left: 4px;
+   width: calc(50% - 4px);
+   border-radius: 9px;
+   background: var(--paper);
+   box-shadow: 0 1px 2px rgba(28, 25, 21, 0.06);
+   transition: transform 0.28s cubic-bezier(0.32, 0.72, 0, 1);
+   z-index: 0;
+  }
+  .segment-pill.on-resume { transform: translateX(100%); }
+  .segment-hint { margin: 0 0 1rem; font-size: 0.75rem; color: var(--faint); }
+  .about-panel { display: none; }
+  .about-panel.is-active { display: block; animation: aboutFade 0.22s ease both; }
+  @keyframes aboutFade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  .panel {
+   background: var(--paper);
+   border: 1px solid var(--line);
+   border-radius: 0.8rem;
+   padding: clamp(1.2rem, 2vw, 2.2rem);
+  }
+  .panel-head {
+   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.7rem;
+   align-items: flex-end;
+   padding-bottom: 1rem;
+   margin-bottom: 1.4rem;
+   border-bottom: 1px solid var(--line);
+  }
+  .panel-head h2 { font-family: var(--serif); font-size: 2rem; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
+  .panel-head p, .dated { color: var(--faint); font-size: 0.85rem; }
+  .subhead { margin: 0 0 0.8rem; }
+  .haplo-grid, .trait-grid, .exam-grid, .ancestry-stats {
+   display: grid; gap: 0.75rem;
+  }
+  .haplo-grid { grid-template-columns: 1fr 1fr; margin-bottom: 2rem; }
+  .trait-grid { grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); }
+  .exam-grid { grid-template-columns: repeat(auto-fit, minmax(12rem, 18rem)); margin-bottom: 1.6rem; }
+  .stack { margin-bottom: 1.7rem; }
+  .trait-chip {
+   text-align: left;
+   width: 100%;
+   background: var(--bg);
+   border: 1px solid var(--line);
+   border-radius: 0.7rem;
+   padding: 0.95rem 1rem;
+   transition: border-color 0.15s ease;
+  }
+  .trait-chip:hover, .trait-chip.is-open { border-color: var(--accent); }
+  .trait-detail { display: none; margin-top: 0.45rem; font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
+  .trait-chip.is-open .trait-detail { display: block; }
+  .haplo-row { display: flex; gap: 0.9rem; align-items: center; }
+  .haplo-ring {
+   width: 5.6rem; height: 5.6rem; border-radius: 999px; flex: none;
+   display: flex; padding: 3px;
+   background: conic-gradient(from 210deg, #234237, #8c6a45, #c4a574, #234237);
+  }
+  .haplo-ring.mt { background: conic-gradient(from 120deg, #8c4a55, #234237, #c4a574, #8c4a55); }
+  .haplo-ring-inner {
+   flex: 1;
+   align-self: stretch;
+   border-radius: 999px; background: var(--paper);
+   display: flex; align-items: center; justify-content: center; flex-direction: column;
+   text-align: center; padding: 0.35rem;
+  }
+  .haplo-ring-inner small { font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); font-weight: 600; }
+  .haplo-ring-inner strong { font-size: 0.78rem; line-height: 1.15; color: var(--accent); }
+  .haplo-ring.mt .haplo-ring-inner strong { font-size: 1.15rem; }
+  .mini-kicker { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); font-weight: 600; }
+  .ancestry {
+   border: 1px solid var(--line);
+   border-radius: 0.7rem;
+   padding: 1rem 1.1rem 1.1rem;
+   margin-bottom: 1.8rem;
+  }
+  .ancestry-top { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.7rem; }
+  .ancestry-top strong { font-family: var(--serif); font-size: 1.55rem; font-weight: 600; display: block; }
+  .ancestry-bar {
+   height: 0.55rem; border-radius: 999px; margin-bottom: 0.9rem;
+   background: linear-gradient(90deg, #234237 0%, #234237 99.5%, #c4b8aa 99.5%, #c4b8aa 100%);
+  }
+  .ancestry-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stat {
+   background: var(--bg);
+   border: 1px solid var(--line);
+   border-radius: 0.55rem;
+   padding: 0.6rem 0.7rem;
+   font-size: 0.9rem;
+  }
+  .stat span { display: block; color: var(--muted); margin-top: 0.15rem; }
+  .note { color: var(--faint); font-size: 0.8rem; line-height: 1.5; margin: 0.8rem 0 0; }
+  .disclaimer { margin: 1.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--faint); font-size: 0.78rem; line-height: 1.5; }
+  .job { margin-bottom: 1.25rem; }
+  .job-top, .edu-top { display: flex; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; align-items: baseline; }
+  .job h3 { margin: 0; font-size: 1.05rem; }
+  .where { margin: 0.1rem 0 0.35rem; color: var(--faint); font-size: 0.85rem; }
+  .job ul, .plain-list { margin: 0.3rem 0 0; padding-left: 1.15rem; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+  .job li, .plain-list li { margin: 0.25rem 0; }
+  .exam {
+   border: 1px solid var(--line);
+   border-radius: 0.55rem;
+   padding: 0.75rem 0.85rem;
+  }
+  .exam strong { display: block; }
+  .exam span, .edu-top span, .job-top span { color: var(--faint); font-size: 0.85rem; }
+  .edu-top { margin-bottom: 0; }
+  .edu-top div span { display: block; color: var(--muted); font-size: 0.92rem; }
+  .skills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .skills span {
+   border: 1px solid var(--line);
+   border-radius: 999px;
+   padding: 0.28rem 0.65rem;
+   font-size: 0.82rem;
+   color: var(--muted);
+  }
+
+  #book, #my-work { scroll-margin-top: 4.5rem; }
+  #view-reader { padding-top: 1.4rem; }
+  #reader-back {
+   background: none; border: 0; padding: 0;
+   color: var(--muted); font-size: 0.9rem; font-weight: 500;
+  }
+  #reader-back:hover { color: var(--ink); }
+  #reader-meta {
+   display: flex; flex-wrap: wrap; gap: 0.35rem 0.55rem;
+   margin: 1.15rem 0 0.7rem;
+   font-size: 0.82rem;
+   color: var(--faint);
+  }
+  #reader-title { font-size: clamp(2.15rem, 4.5vw, 3.15rem); margin-bottom: 1.4rem; }
+  .prose-custom {
+   font-family: var(--serif);
+   font-optical-sizing: auto;
+   font-size: 1.125rem;
+   line-height: 1.65;
+   color: var(--ink);
+   max-width: none;
+   overflow-wrap: break-word;
+  }
+  .prose-custom h1, .prose-custom h2, .prose-custom h3 {
+   font-family: var(--serif);
+   font-weight: 600;
+   letter-spacing: -0.02em;
+   line-height: 1.25;
+   margin: 1.8em 0 0.45em;
+  }
+  .prose-custom h2 { font-size: 1.55rem; }
+  .prose-custom h3 { font-size: 1.25rem; }
+  .prose-custom p { margin: 0 0 1.05em; }
+  .prose-custom a { color: var(--accent); text-underline-offset: 3px; }
+  .prose-custom ul, .prose-custom ol { margin: 0.6em 0 1.1em; padding-left: 1.25em; }
+  .prose-custom li { margin: 0.25em 0; }
+  .prose-custom table {
+   width: 100%;
+   border-collapse: collapse;
+   margin: 1.4em 0 1.6em;
+   font-family: var(--sans);
+   font-size: 0.92rem;
+   line-height: 1.4;
+  }
+  .prose-custom th, .prose-custom td {
+   border: 1px solid var(--line);
+   padding: 0.55rem 0.75rem;
+   text-align: left;
+   vertical-align: top;
+  }
+  .prose-custom th { background: color-mix(in srgb, var(--line) 45%, transparent); font-weight: 600; }
+  .prose-custom blockquote {
+   margin: 1.2em 0;
+   padding-left: 1rem;
+   border-left: 2px solid var(--accent);
+   color: var(--muted);
+   font-style: italic;
+  }
+  .prose-custom hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+  .prose-custom img { border: 1px solid var(--line); border-radius: 0.4rem; margin: 1em 0; background: #fff; }
+  .prose-custom code {
+   font-size: 0.86em;
+   background: color-mix(in srgb, var(--line) 55%, transparent);
+   padding: 0.1em 0.3em;
+   border-radius: 0.25rem;
+  }
+  .reader-foot {
+   margin-top: 2.4rem;
+   padding-top: 1rem;
+   border-top: 1px solid var(--line);
+   display: flex; flex-wrap: wrap; gap: 0.7rem 1rem;
+   font-size: 0.92rem;
+  }
+  .reader-foot button { background: none; border: 0; padding: 0; color: var(--accent); font-weight: 600; }
+
+  .site-footer { border-top: 1px solid var(--line); padding: 1.6rem 0 2rem; }
+  .footer-inner {
+   display: flex; flex-wrap: wrap; gap: 0.8rem 1.5rem;
+   justify-content: space-between; align-items: center;
+   color: var(--muted); font-size: 0.9rem;
+  }
+  .footer-name { font-family: var(--serif); color: var(--ink); font-weight: 600; font-size: 1.05rem; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; }
+  .footer-links button { background: none; border: 0; padding: 0; color: var(--muted); }
+  .footer-links a, .footer-links button:hover, .footer-links a:hover { color: var(--ink); }
+  .legal { color: var(--faint); font-size: 0.78rem; }
+
+  .drawer { position: fixed; inset: 0; z-index: 60; }
+  .drawer-backdrop { position: absolute; inset: 0; background: rgba(28, 25, 21, 0.45); }
+  .drawer-panel {
+   position: absolute; top: 0; right: 0; height: 100%;
+   width: min(19rem, 90vw);
+   background: var(--paper);
+   border-left: 1px solid var(--line);
+   padding: 1.1rem 1.1rem 1.5rem;
+   display: flex; flex-direction: column;
+  }
+  .drawer-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+  .drawer-top strong { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; }
+  .drawer nav { display: flex; flex-direction: column; }
+  .drawer nav button {
+   background: none; border: 0; text-align: left;
+   padding: 0.8rem 0.2rem;
+   border-bottom: 1px solid var(--line);
+   font-size: 1.02rem;
+  }
+
+  .fade-in { animation: fadeIn 0.25s ease both; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  @media (min-width: 800px) {
+   .desktop-nav { display: flex; margin-left: auto; }
+   .bar-tools { margin-left: 0.35rem; }
+   .menu-btn { display: none; }
+   .bar, .page, .footer-inner { width: min(var(--page), calc(100% - 4rem)); }
+  }
+  @media (max-width: 800px) {
+   .steps, .guide-grid, .work, .haplo-grid, .exam-grid, .ancestry-stats { grid-template-columns: 1fr; }
+   .work { gap: 1.1rem; }
+   .identity, .about-intro { align-items: flex-start; }
+   .prose-custom { font-size: 1.0625rem; line-height: 1.62; }
+   .prose-custom table { display: block; overflow-x: auto; }
+   .calendly-frame { min-height: 920px; }
+  }
+  @media (max-width: 520px) {
+   .bar, .page, .footer-inner { width: min(var(--page), calc(100% - 2rem)); }
+   .identity .avatar, .about-intro .avatar { width: 4.4rem; height: 4.4rem; }
+  }
  </style>
 </head>
-<body class="min-h-screen">
- <header class="sticky top-0 z-50 border-b border-slate-200/80 dark:border-slate-800 bg-white/90 dark:bg-slate-950/90 backdrop-blur-xl">
- <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-3">
- <button type="button" onclick="showView('home')" class="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0">
- <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-900 dark:bg-sky-500 text-white flex items-center justify-center text-xs sm:text-sm font-bold shrink-0">AK</div>
- <div class="text-left leading-tight min-w-0">
- <div class="font-bold tracking-tight text-sm sm:text-base text-slate-900 dark:text-slate-50 truncate">Amir Katzir</div>
- <div class="text-[9px] sm:text-[10px] uppercase tracking-[0.14em] text-slate-500 font-medium">Blog</div>
- </div>
- </button>
-
- <nav class="hidden md:flex items-center gap-0.5 text-sm">
- <button type="button" onclick="showView('home')" data-nav="home" class="nav-link px-3 py-2 rounded-lg">Home</button>
- <button type="button" onclick="showView('consulting')" data-nav="consulting" class="nav-link px-3 py-2 rounded-lg">College Consulting</button>
- <button type="button" onclick="showView('about')" data-nav="about" class="nav-link px-3 py-2 rounded-lg">About</button>
- </nav>
-
- <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
- <button type="button" onclick="toggleTheme()" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500" aria-label="Toggle theme">
- <span id="theme-icon">🌙</span>
- </button>
- <button type="button" id="mobile-menu-btn" class="md:hidden inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-medium">
- <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
- Menu
- </button>
- </div>
- </div>
+<body>
+ <a class="skip" href="#content">Skip to content</a>
+ <header class="site-header">
+  <div class="bar">
+   <button type="button" class="brand" onclick="showView('home')">
+    <img src="https://github.com/KatzirAmir.png" alt="" width="30" height="30">
+    <span>Amir Katzir</span>
+   </button>
+   <nav class="desktop-nav" aria-label="Primary">
+    <button type="button" onclick="showView('home')" data-nav="home" class="nav-link">Home</button>
+    <button type="button" onclick="showView('consulting')" data-nav="consulting" class="nav-link">College Consulting</button>
+    <button type="button" onclick="showView('about')" data-nav="about" class="nav-link">About</button>
+   </nav>
+   <div class="bar-tools">
+    <button type="button" onclick="toggleTheme()" class="icon-btn" aria-label="Toggle theme"><span id="theme-icon">🌙</span></button>
+    <button type="button" id="mobile-menu-btn" class="menu-btn" aria-label="Open menu">
+     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+     Menu
+    </button>
+   </div>
+  </div>
  </header>
 
- <main>
- <div class="max-w-6xl mx-auto px-6 sm:px-10 lg:px-16 pt-6 sm:pt-10 pb-16 sm:pb-20">
+ <main id="content">
+  <div class="page">
 
- <!-- ===================== HOME = BLOG ===================== -->
- <section id="view-home" class="fade-in">
- <div class="max-w-2xl mx-auto mb-8 sm:mb-10 text-center">
- <h1 class="font-display text-4xl sm:text-5xl tracking-tight text-slate-900 dark:text-white">Writing</h1>
- <p class="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-400">
- Notes on college, career, and systems. Search and filter below.
- </p>
- </div>
+   <section id="view-home" class="fade-in">
+    <div class="measure">
+     <div class="identity">
+      <img class="avatar" src="https://github.com/KatzirAmir.png" alt="Amir Katzir" width="86" height="86">
+      <div>
+       <h1>Amir Katzir</h1>
+       <p class="tagline">Analytics Engineer * Statistics Enthusiast * Cal '25</p>
+       <p class="blurb">I'm Amir Katzir. I majored in Statistics at UC Berkeley, started as an actuary, pivoted to analytics engineering, and occasionally write blog posts.</p>
+      </div>
+     </div>
+     <div class="writing-head">
+      <h2>Writing</h2>
+      <p class="dek">Notes on college, career, and systems. Search and filter below.</p>
+     </div>
+     <div class="filters">
+      <input id="search-input" class="search-input" type="search" placeholder="Search posts" oninput="filterPosts()" aria-label="Search posts">
+      <div id="tag-filters"></div>
+     </div>
+     <div id="posts-grid" class="post-list"></div>
+     <div id="no-results" class="empty hidden">No posts match.</div>
+    </div>
+   </section>
 
- <!-- Featured -->
- <div onclick="loadPost('a-different-path-to-college')"
- class="card card-hover rounded-2xl sm:rounded-3xl p-6 sm:p-8 cursor-pointer group mb-6">
- <div class="section-label mb-2">Featured</div>
- <div class="flex flex-wrap gap-2 mb-3">
- <span class="text-xs px-2.5 py-1 rounded-full bg-sky-50 text-sky-800 dark:bg-sky-950 dark:text-sky-300 font-medium border border-sky-100 dark:border-sky-900">college</span>
- <span class="text-xs px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300 font-medium">berkeley</span>
- </div>
- <h2 class="text-xl sm:text-2xl font-semibold tracking-tight mb-2 group-hover:text-sky-700 dark:group-hover:text-sky-300 transition">A Different Path to College</h2>
- <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed mb-3">
- Early graduation from Gunn, Foothill TAG sprint, strategic applications, UC Berkeley.
- </p>
- <div class="text-sm text-slate-500">June 14, 2026 · 7 min read</div>
- </div>
+   <section id="view-consulting" class="hidden fade-in">
+    <div class="hero">
+     <div class="kicker">College Consulting</div>
+     <h1>College planning for Bay Area high school students</h1>
+     <p class="dek">Dual enrollment, major choice, TAG/transfer, and course plans you can actually stick to.</p>
+     <div class="hero-actions">
+      <a href="#book" onclick="scrollToBook(event)" class="btn-primary">Book a free 15-min intro</a>
+     </div>
+     <ul class="facts">
+      <li>Gunn → Foothill → Berkeley</li>
+      <li>UC-focused</li>
+      <li>Dual enrollment &amp; TAG</li>
+     </ul>
+    </div>
 
- <div class="sticky top-14 sm:top-16 z-30 py-3 mb-4 bg-[var(--surface)]/95 backdrop-blur border-b border-slate-200/80 dark:border-slate-800">
- <div class="flex flex-col sm:flex-row gap-3">
- <input id="search-input" type="search" placeholder="Search posts…" oninput="filterPosts()"
- class="input-field flex-1 px-4 py-2.5 text-sm">
- <div id="tag-filters" class="flex flex-wrap gap-2 items-center"></div>
- </div>
- </div>
+    <div class="steps">
+     <div class="step">
+      <div class="step-num">01</div>
+      <h3>Diagnose</h3>
+      <p>Understanding where you are and providing context on what the UC cares about.</p>
+     </div>
+     <div class="step">
+      <div class="step-num">02</div>
+      <h3>Design</h3>
+      <p>Plan course selection, dual enrollment options, possible majors, and UC campuses.</p>
+     </div>
+     <div class="step">
+      <div class="step-num">03</div>
+      <h3>Execute</h3>
+      <p>Produce a personalized guide with various action paths that all lead to a successful college experience.</p>
+     </div>
+    </div>
 
- <div id="posts-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
- <div id="no-results" class="hidden mt-8 text-center text-sm text-slate-500">No posts match.</div>
- </section>
+    <div class="block">
+     <div class="kicker">Guides</div>
+     <h2 class="section-title">Free resources</h2>
+     <p class="dek">Free write-ups on the UC stuff I actually use. Skim these first, then book a short intro if you want a plan for your transcript.</p>
+     <div id="guides-grid" class="guide-grid"></div>
+    </div>
 
- <!-- ===================== COLLEGE CONSULTING ===================== -->
- <section id="view-consulting" class="hidden fade-in">
- <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-soft mb-10">
- <div class="relative px-5 sm:px-10 lg:px-12 py-10 sm:py-16 text-center">
- <div class="section-label mb-3">College Consulting</div>
- <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] tracking-tight leading-[1.08] text-slate-900 dark:text-white max-w-3xl mx-auto">
- College planning for Bay Area high school students
- </h1>
- <p class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
- Dual enrollment, major choice, TAG/transfer, and course plans you can actually stick to.
- </p>
- <div class="mt-8 flex justify-center">
- <a href="#book" onclick="scrollToBook(event)" class="btn-primary inline-flex px-7 py-3.5 rounded-xl text-base">
- Book a free 15-min intro
- </a>
- </div>
- <div class="mt-8 flex flex-wrap justify-center gap-3 text-sm text-slate-500">
- <span class="px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950">Gunn → Foothill → Berkeley</span>
- <span class="px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950">UC-focused</span>
- <span class="px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950">Dual enrollment &amp; TAG</span>
- </div>
- </div>
- </div>
+    <div id="my-work" class="block scroll-mt">
+     <div class="kicker">My work</div>
+     <h2 class="section-title">Sample planning package</h2>
+     <p class="dek">A real dual-enrollment → UC Berkeley Statistics path (with Economics prep), shown the way I deliver it: requirements mapped to courses, term by term.</p>
+     <div class="work">
+      <div>
+       <div class="kicker">Deliverable example</div>
+       <h3>College plan workbook</h3>
+       <p>Three tabs: Transfer Prep (IGETC + Econ ASSIST + APs), Berkeley Graduation (Stats major + L&amp;S rules), and a Course Plan you can update each term. Clean black / tan / white layout with blue headers only.</p>
+       <ul>
+        <li>Every requirement next to the course that completed it</li>
+        <li>CIS 107 (SJCC) → Data 8 for Statistics</li>
+        <li>Quarter-by-quarter dual enrollment through graduation</li>
+       </ul>
+       <div class="actions">
+        <button type="button" onclick="loadGuide('sample-plan')" class="btn-primary">See the walkthrough →</button>
+        <a href="assets/sample-packages/Amir-College-Plan-Sample.xlsx" download class="btn-secondary">Download Excel sample</a>
+       </div>
+      </div>
+      <button type="button" class="shot" onclick="loadGuide('sample-plan')">
+       <img src="assets/sample-packages/screenshots/01-transfer-prep-igetc.png" alt="Sample Transfer Prep IGETC tab" loading="lazy">
+       <span>Transfer Prep tab (excerpt) · click for full guide</span>
+      </button>
+     </div>
+    </div>
 
- <div class="grid sm:grid-cols-3 gap-4 mb-12">
- <div class="card rounded-2xl p-5">
- <div class="text-sky-700 dark:text-sky-400 font-semibold text-sm mb-2">01 · Diagnose</div>
- <p class="text-sm text-slate-600 dark:text-slate-400">Understanding where you are and providing context on what the UC cares about.</p>
- </div>
- <div class="card rounded-2xl p-5">
- <div class="text-sky-700 dark:text-sky-400 font-semibold text-sm mb-2">02 · Design</div>
- <p class="text-sm text-slate-600 dark:text-slate-400">Plan course selection, dual enrollment options, possible majors, and UC campuses.</p>
- </div>
- <div class="card rounded-2xl p-5">
- <div class="text-sky-700 dark:text-sky-400 font-semibold text-sm mb-2">03 · Execute</div>
- <p class="text-sm text-slate-600 dark:text-slate-400">Produce a personalized guide with various action paths that all lead to a successful college experience.</p>
- </div>
- </div>
+    <div id="book" class="block">
+     <div class="kicker">Book</div>
+     <h2 class="section-title">Start with a free 15-minute intro</h2>
+     <p class="dek">Fill the short form, then book a free 15-minute Google Meet intro.</p>
+     <ol class="book-list">
+      <li class="book-card">
+       <div class="book-head">
+        <div>
+         <div class="kicker">Step 1</div>
+         <h3>Intake form</h3>
+         <p>Quick context so the intro call is useful.</p>
+        </div>
+        <a id="form-open-link" href="#" target="_blank" rel="noopener" class="btn-secondary">Open in new tab ↗</a>
+       </div>
+       <div class="book-frame">
+        <iframe id="google-form-iframe" title="College Consulting intake form" loading="lazy"></iframe>
+       </div>
+      </li>
+      <li class="book-card">
+       <div class="book-head">
+        <div>
+         <div class="kicker">Step 2</div>
+         <h3>Book the free 15-minute intro</h3>
+         <p>Google Meet · free intro call</p>
+        </div>
+        <a id="calendly-open-link" href="#" target="_blank" rel="noopener" class="btn-primary">Open Calendly ↗</a>
+       </div>
+       <div class="book-frame">
+        <iframe id="calendly-iframe" class="calendly-frame" title="Schedule a free 15-minute college consulting intro" loading="lazy"></iframe>
+       </div>
+      </li>
+     </ol>
+    </div>
+   </section>
 
- <!-- Guides (only here) -->
- <div class="mb-12">
- <div class="mb-5 text-center">
- <div class="section-label mb-2">Guides</div>
- <h2 class="font-display text-3xl tracking-tight">Free resources</h2>
- <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
- Free write-ups on the UC stuff I actually use. Skim these first, then book a short intro if you want a plan for your transcript.
- </p>
- </div>
- <div id="guides-grid" class="grid sm:grid-cols-2 gap-4"></div>
- </div>
+   <section id="view-about" class="hidden fade-in">
+    <div class="about-intro">
+     <img class="avatar" src="https://github.com/KatzirAmir.png" alt="Amir Katzir" width="86" height="86">
+     <div class="about-copy">
+      <div class="kicker">About</div>
+      <h1>Amir Katzir</h1>
+      <p class="tagline">Analytics Engineer * Statistics Enthusiast * Cal '25</p>
+      <p class="bio">Gunn → Foothill dual enrollment → Berkeley transfer. I help Bay Area families map UC paths the same way I planned mine: free 15-minute intro, then optional working sessions.</p>
+      <div class="inline-links">
+       <a href="https://www.linkedin.com/in/amir-katzir" target="_blank" rel="noopener">LinkedIn ↗</a>
+       <a href="https://github.com/KatzirAmir" target="_blank" rel="noopener">GitHub ↗</a>
+       <button type="button" onclick="showView('consulting')">College Consulting →</button>
+      </div>
+     </div>
+    </div>
 
- <!-- Sample work showcase -->
- <div id="my-work" class="mb-12 scroll-mt-24">
- <div class="mb-5 text-center">
- <div class="section-label mb-2">My work</div>
- <h2 class="font-display text-3xl tracking-tight">Sample planning package</h2>
- <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
- A real dual-enrollment → UC Berkeley Statistics path (with Economics prep), shown the way I deliver it: requirements mapped to courses, term by term.
- </p>
- </div>
- <div id="work-showcase" class="card rounded-2xl sm:rounded-3xl overflow-hidden">
- <div class="grid lg:grid-cols-2 gap-0">
- <div class="p-6 sm:p-8 lg:p-10 flex flex-col justify-center order-2 lg:order-1">
- <div class="text-xs font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-400 mb-2">Deliverable example</div>
- <h3 class="font-display text-2xl tracking-tight mb-3">College plan workbook</h3>
- <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mb-4">
- Three tabs: Transfer Prep (IGETC + Econ ASSIST + APs), Berkeley Graduation (Stats major + L&amp;S rules), and a Course Plan you can update each term. Clean black / tan / white layout with blue headers only.
- </p>
- <ul class="text-sm text-slate-600 dark:text-slate-400 space-y-2 mb-6 list-disc list-inside">
- <li>Every requirement next to the course that completed it</li>
- <li>CIS 107 (SJCC) → Data 8 for Statistics</li>
- <li>Quarter-by-quarter dual enrollment through graduation</li>
- </ul>
- <div class="flex flex-col sm:flex-row gap-3">
- <button type="button" onclick="loadGuide('sample-plan')"
- class="btn-primary inline-flex justify-center px-5 py-2.5 rounded-xl text-sm font-semibold">
- See the walkthrough →
- </button>
- <a href="assets/sample-packages/Amir-College-Plan-Sample.xlsx" download
- class="btn-secondary inline-flex justify-center px-5 py-2.5 rounded-xl text-sm font-semibold">
- Download Excel sample
- </a>
- </div>
- </div>
- <div class="bg-slate-50 dark:bg-slate-950/50 p-4 sm:p-6 flex items-center justify-center order-1 lg:order-2 border-b lg:border-b-0 lg:border-l border-slate-100 dark:border-slate-800">
- <button type="button" onclick="loadGuide('sample-plan')" class="block w-full max-w-md focus:outline-none focus:ring-2 focus:ring-sky-500 rounded-xl">
- <img src="assets/sample-packages/screenshots/01-transfer-prep-igetc.png"
- alt="Sample Transfer Prep IGETC tab"
- class="w-full rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm"
- loading="lazy" />
- <span class="block text-center text-xs text-slate-500 mt-2">Transfer Prep tab (excerpt) · click for full guide</span>
- </button>
- </div>
- </div>
- </div>
- </div>
+    <div class="segment-track" role="tablist" aria-label="About sections">
+     <div id="segment-pill" class="segment-pill" aria-hidden="true"></div>
+     <button type="button" class="segment-btn is-active" data-about-tab="dna" role="tab" aria-selected="true">DNA</button>
+     <button type="button" class="segment-btn" data-about-tab="resume" role="tab" aria-selected="false">Resume</button>
+    </div>
+    <p class="segment-hint">Swipe left/right · or tap a tab</p>
 
- <!-- Booking -->
- <div id="book" class="scroll-mt-24">
- <div class="mb-6 text-center">
- <div class="section-label mb-2">Book</div>
- <h2 class="font-display text-3xl sm:text-4xl tracking-tight">Start with a free 15-minute intro</h2>
- <p class="mt-2 text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
- Fill the short form, then book a free 15-minute Google Meet intro.
- </p>
- </div>
+    <div id="about-swipe">
+     <div id="about-panels">
+      <div class="about-panel is-active" data-panel="dna" role="tabpanel">
+       <div class="panel">
+        <div class="panel-head">
+         <div>
+          <h2>DNA snapshot</h2>
+          <p>Appearance, ancestry, and haplogroups from my 23andMe summary</p>
+         </div>
+         <span class="dated">Printed summary · May 2025</span>
+        </div>
 
- <ol class="space-y-8 max-w-4xl mx-auto">
- <li class="card rounded-2xl sm:rounded-3xl overflow-hidden">
- <div class="px-5 sm:px-7 pt-6 pb-4 border-b border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
- <div>
- <div class="text-xs font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-400 mb-1">Step 1</div>
- <h3 class="text-xl font-semibold">Intake form</h3>
- <p class="text-sm text-slate-500 mt-1">Quick context so the intro call is useful.</p>
- </div>
- <a id="form-open-link" href="#" target="_blank" rel="noopener"
- class="btn-secondary inline-flex px-4 py-2 rounded-xl text-sm shrink-0">Open in new tab ↗</a>
- </div>
- <div class="p-2 sm:p-3 bg-slate-50/80 dark:bg-slate-950/40">
- <iframe id="google-form-iframe"
- class="w-full rounded-xl border-0 bg-white"
- style="min-height:1100px"
- title="College Consulting intake form"
- loading="lazy"></iframe>
- </div>
- </li>
+        <div class="stack">
+         <div class="kicker subhead">Deep ancestry</div>
+         <div class="haplo-grid">
+          <button type="button" class="trait-chip" data-trait-toggle>
+           <div class="haplo-row">
+            <div class="haplo-ring" aria-hidden="true"><div class="haplo-ring-inner"><small>Y</small><strong>G-FGC<br>32413</strong></div></div>
+            <div>
+             <div class="mini-kicker">Paternal (Y)</div>
+             <div style="font-weight:600;font-size:1.05rem">G-FGC32413</div>
+             <div class="where">Father’s line · Y chromosome</div>
+            </div>
+           </div>
+           <div class="trait-detail">Y-DNA tracks the direct paternal line. G shows up across Europe, the Near East, and the Caucasus. <strong>FGC32413</strong> is a more specific branch under G.</div>
+          </button>
+          <button type="button" class="trait-chip" data-trait-toggle>
+           <div class="haplo-row">
+            <div class="haplo-ring mt" aria-hidden="true"><div class="haplo-ring-inner"><small>mt</small><strong>H1</strong></div></div>
+            <div>
+             <div class="mini-kicker">Maternal (mtDNA)</div>
+             <div style="font-weight:600;font-size:1.05rem">H1</div>
+             <div class="where">Mother’s line · mitochondrial DNA</div>
+            </div>
+           </div>
+           <div class="trait-detail"><strong>H1</strong> is a common European maternal line (under the broader H family). It follows mom, maternal grandma, and so on.</div>
+          </button>
+         </div>
+        </div>
 
- <li class="card rounded-2xl sm:rounded-3xl overflow-hidden">
- <div class="px-5 sm:px-7 pt-6 pb-4 border-b border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
- <div>
- <div class="text-xs font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-400 mb-1">Step 2</div>
- <h3 class="text-xl font-semibold">Book the free 15-minute intro</h3>
- <p class="text-sm text-slate-500 mt-1">Google Meet · free intro call</p>
- </div>
- <a id="calendly-open-link" href="#" target="_blank" rel="noopener"
- class="btn-primary inline-flex px-4 py-2 rounded-xl text-sm shrink-0">Open Calendly ↗</a>
- </div>
- <div class="p-2 sm:p-3">
- <iframe id="calendly-iframe"
- class="calendly-frame"
- title="Schedule a free 15-minute college consulting intro"
- loading="lazy"></iframe>
- </div>
- </li>
- </ol>
+        <div class="stack">
+         <div class="kicker subhead">Ancestry composition</div>
+         <div class="ancestry">
+          <div class="ancestry-top">
+           <div>
+            <strong>99.5% European</strong>
+            <span class="where">Ashkenazi Jewish · 99.5%</span>
+           </div>
+           <div class="where" style="text-align:right">WANA 0.4%<br>Unassigned 0.1%</div>
+          </div>
+          <div class="ancestry-bar" title="99.5% Ashkenazi Jewish / European"></div>
+          <div class="ancestry-stats">
+           <div class="stat">Ashkenazi Jewish<span>99.5%</span></div>
+           <div class="stat">W. Asian &amp; N. African<span>0.4%</span></div>
+           <div class="stat">Unassigned<span>0.1%</span></div>
+          </div>
+          <p class="note">Neanderthal: fewer variants than 68% of 23andMe customers.</p>
+         </div>
+        </div>
 
- </div>
- </section>
+        <div class="stack">
+         <div class="kicker subhead">Physical appearance</div>
+         <div class="trait-grid" id="dna-trait-grid"></div>
+        </div>
+        <div>
+         <div class="kicker subhead">Body &amp; lifestyle</div>
+         <div class="trait-grid" id="dna-wellness-grid"></div>
+        </div>
+        <p class="disclaimer">These are genetic predictions and they do not fully reflect my true traits.</p>
+       </div>
+      </div>
 
- <!-- ===================== ABOUT ===================== -->
- <section id="view-about" class="hidden fade-in">
- <div class="mb-8 text-center">
- <div class="section-label mb-3">About</div>
- <h1 class="font-display text-4xl sm:text-5xl tracking-tight mb-6">Amir Katzir</h1>
+      <div class="about-panel" data-panel="resume" role="tabpanel">
+       <div class="panel">
+        <div class="panel-head">
+         <div>
+          <h2>Resume</h2>
+          <p>Latest copy</p>
+         </div>
+         <a href="assets/Amir-Katzir-Resume.pdf" target="_blank" rel="noopener" class="btn-secondary">PDF</a>
+        </div>
 
- <div class="card rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-12 flex flex-col sm:flex-row gap-6 sm:gap-8 items-center text-center sm:text-left w-full">
- <img src="https://avatars.githubusercontent.com/u/144059552?v=4" alt="Amir Katzir"
- class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover ring-1 ring-slate-200 dark:ring-slate-700 shrink-0" width="112" height="112">
- <div class="flex-1">
- <p class="text-xl sm:text-2xl text-slate-800 dark:text-slate-100 leading-snug font-semibold">
- Actuarial Analyst @ Next Insurance<br>
- <span class="font-medium text-lg sm:text-xl text-slate-600 dark:text-slate-300">Statistics @ UC Berkeley</span>
- </p>
- <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed max-w-xl">
- Gunn → Foothill dual enrollment → Berkeley transfer. I help Bay Area families map UC paths the same way I planned mine: free 15-minute intro, then optional working sessions.
- </p>
- <div class="mt-4 flex flex-wrap gap-3 text-sm">
- <a href="https://www.linkedin.com/in/amir-katzir" target="_blank" rel="noopener" class="text-sky-700 dark:text-sky-400 font-medium hover:underline">LinkedIn ↗</a>
- <a href="https://github.com/KatzirAmir" target="_blank" rel="noopener" class="text-sky-700 dark:text-sky-400 font-medium hover:underline">GitHub ↗</a>
- <button type="button" onclick="showView('consulting')" class="text-sky-700 dark:text-sky-400 font-medium hover:underline">College Consulting →</button>
- </div>
- </div>
- </div>
- </div>
+        <div class="stack">
+         <div class="kicker subhead">Exams</div>
+         <div class="exam-grid">
+          <div class="exam"><strong>Exam P</strong><span>Passed May 2024</span></div>
+          <div class="exam"><strong>Exam FM</strong><span>Passed Oct 2025</span></div>
+         </div>
+        </div>
 
- <!-- iOS-style segment: DNA | Resume -->
- <div class="segment-track mb-6" role="tablist" aria-label="About sections">
- <div id="segment-pill" class="segment-pill" aria-hidden="true"></div>
- <button type="button" class="segment-btn is-active" data-about-tab="dna" role="tab" aria-selected="true">DNA</button>
- <button type="button" class="segment-btn" data-about-tab="resume" role="tab" aria-selected="false">Resume</button>
- </div>
- <p class="text-center text-xs text-slate-500 mb-5">Swipe left/right · or tap a tab</p>
+        <div class="stack">
+         <div class="kicker subhead">Work experience</div>
+         <div class="job">
+          <div class="job-top">
+           <h3>Analytics Engineer · ERGO NEXT</h3>
+           <span>Sep 2026 – Present</span>
+          </div>
+         </div>
+         <div class="job">
+          <div class="job-top">
+           <h3>Actuarial Analyst · Next Insurance</h3>
+           <span>Oct 2025 – Sep 2026</span>
+          </div>
+          <p class="where">Palo Alto, CA</p>
+          <ul>
+           <li>Executed Workers’ Compensation and Commercial Property base rate filings across multiple jurisdictions.</li>
+           <li>Automated multi-line reporting with SQL and Python; hosted collaborative monthly reports on Confluence via Jupyter.</li>
+          </ul>
+         </div>
+         <div class="job">
+          <div class="job-top">
+           <h3>Actuarial Intern · Next Insurance</h3>
+           <span>Jun 2025 – Oct 2025</span>
+          </div>
+          <p class="where">Palo Alto, CA</p>
+          <ul>
+           <li>Built a claims “source of truth” dashboard used widely for internal performance tracking.</li>
+           <li>Created PL and Inland Marine monitoring dashboards integrating policy and claims data.</li>
+           <li>Addressed regulatory objections using S&amp;P Global / Capital IQ statutory data.</li>
+          </ul>
+         </div>
+         <div class="job">
+          <div class="job-top">
+           <h3>Aon Early Careers Actuary Internship Program</h3>
+           <span>Feb 2025 – Apr 2025</span>
+          </div>
+          <ul>
+           <li>Medical vendor evaluations for self-insured plans; Excel projections of plan-paid claims and fees.</li>
+           <li>Client-facing presentations with data-driven vendor recommendations.</li>
+          </ul>
+         </div>
+        </div>
 
- <div id="about-swipe" class="about-swipe-wrap">
- <div id="about-panels" class="about-panels">
+        <div class="stack">
+         <div class="kicker subhead">UC Berkeley projects</div>
+         <ul class="plain-list">
+          <li><strong>Insurance Corporation Financials</strong> - Excel tool for 9,500+ rows of insurance data; trend models and forecast accuracy.</li>
+          <li><strong>California Fire Map</strong> - R/Shiny app for geospatial wildfire patterns (CAL FIRE API + shapefiles).</li>
+         </ul>
+        </div>
 
- <!-- DNA PANEL -->
- <div class="about-panel is-active px-0.5" data-panel="dna" role="tabpanel">
- <div class="card rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-12">
- <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-8 pb-6 border-b resume-rule">
- <div>
- <h2 class="font-display text-3xl tracking-tight">DNA snapshot</h2>
- <p class="text-sm text-slate-500 mt-1">Appearance, ancestry, and haplogroups from my 23andMe summary</p>
- </div>
- <span class="text-xs text-slate-400">Printed summary · May 2025</span>
- </div>
+        <div class="stack">
+         <div class="kicker subhead">Education</div>
+         <div class="edu-top">
+          <div>
+           <strong>UC Berkeley</strong>
+           <span>B.A. Statistics · GPA 3.67</span>
+          </div>
+          <span>May 2025</span>
+         </div>
+        </div>
 
- <!-- Haplogroups -->
- <div class="mb-10">
- <div class="section-label mb-4">Deep ancestry</div>
- <div class="grid sm:grid-cols-2 gap-5">
- <button type="button" class="trait-chip card rounded-2xl p-5 text-left w-full" data-trait-toggle>
- <div class="flex items-center gap-4">
- <div class="haplo-ring shrink-0">
- <div class="haplo-ring-inner">
- <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Y</div>
- <div class="text-sm font-bold text-sky-700 dark:text-sky-400 leading-tight">G-FGC<br>32413</div>
- </div>
- </div>
- <div class="min-w-0">
- <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Paternal (Y)</div>
- <div class="font-semibold text-lg">G-FGC32413</div>
- <div class="text-sm text-slate-500">Father’s line · Y chromosome</div>
- </div>
- </div>
- <div class="trait-detail">
- Y-DNA tracks the direct paternal line. G shows up across Europe, the Near East, and the Caucasus. <strong class="text-slate-700 dark:text-slate-200">FGC32413</strong> is a more specific branch under G.
- </div>
- </button>
+        <div>
+         <div class="kicker subhead">Skills</div>
+         <div class="skills">
+          <span>SQL</span><span>Python</span><span>Databricks</span><span>R</span><span>Jupyter</span><span>Quarto</span><span>GitHub</span><span>Shiny</span><span>Microsoft Office</span><span>LLMs / Prompting</span><span>English · Hebrew</span>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
 
- <button type="button" class="trait-chip card rounded-2xl p-5 text-left w-full" data-trait-toggle>
- <div class="flex items-center gap-4">
- <div class="haplo-ring shrink-0" style="background: conic-gradient(from 120deg, #f472b6, #c084fc, #38bdf8, #f472b6);">
- <div class="haplo-ring-inner">
- <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">mt</div>
- <div class="text-xl font-bold text-fuchsia-600 dark:text-fuchsia-400">H1</div>
- </div>
- </div>
- <div class="min-w-0">
- <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Maternal (mtDNA)</div>
- <div class="font-semibold text-lg">H1</div>
- <div class="text-sm text-slate-500">Mother’s line · mitochondrial DNA</div>
- </div>
- </div>
- <div class="trait-detail">
- <strong class="text-slate-700 dark:text-slate-200">H1</strong> is a common European maternal line (under the broader H family). It follows mom, maternal grandma, and so on.
- </div>
- </button>
- </div>
- </div>
-
- <!-- Ancestry composition -->
- <div class="mb-10">
- <div class="section-label mb-4">Ancestry composition</div>
- <div class="card rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800">
- <div class="flex flex-wrap items-end justify-between gap-2 mb-3">
- <div>
- <div class="text-2xl font-semibold tracking-tight">99.5% European</div>
- <div class="text-sm text-slate-500">Ashkenazi Jewish · 99.5%</div>
- </div>
- <div class="text-right text-xs text-slate-500">
- <div>WANA 0.4%</div>
- <div>Unassigned 0.1%</div>
- </div>
- </div>
- <div class="ancestry-bar mb-4" title="99.5% Ashkenazi Jewish / European"></div>
- <div class="grid sm:grid-cols-3 gap-3 text-sm">
- <div class="rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-100 dark:border-slate-800 px-3 py-2.5">
- <div class="flex items-center gap-2 mb-0.5"><span class="dna-dot" style="background:#6366f1"></span><span class="font-medium">Ashkenazi Jewish</span></div>
- <div class="text-slate-500 pl-4">99.5%</div>
- </div>
- <div class="rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-100 dark:border-slate-800 px-3 py-2.5">
- <div class="flex items-center gap-2 mb-0.5"><span class="dna-dot" style="background:#94a3b8"></span><span class="font-medium">W. Asian &amp; N. African</span></div>
- <div class="text-slate-500 pl-4">0.4%</div>
- </div>
- <div class="rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-100 dark:border-slate-800 px-3 py-2.5">
- <div class="flex items-center gap-2 mb-0.5"><span class="dna-dot" style="background:#cbd5e1"></span><span class="font-medium">Unassigned</span></div>
- <div class="text-slate-500 pl-4">0.1%</div>
- </div>
- </div>
- <p class="text-xs text-slate-500 mt-4">Neanderthal: fewer variants than 68% of 23andMe customers.</p>
- </div>
- </div>
-
- <!-- Physical appearance -->
- <div class="mb-10">
- <div class="section-label mb-2">Physical appearance</div>
- <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3" id="dna-trait-grid">
- <!-- filled by JS -->
- </div>
- </div>
-
- <!-- Wellness / fun -->
- <div class="mb-2">
- <div class="section-label mb-4">Body &amp; lifestyle</div>
- <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3" id="dna-wellness-grid"></div>
- </div>
-
- <p class="text-xs text-slate-400 mt-8 leading-relaxed border-t resume-rule pt-5">
- These are genetic predictions and they do not fully reflect my true traits.
- </p>
- </div>
- </div>
-
-
- <!-- RESUME PANEL -->
- <div class="about-panel px-0.5" data-panel="resume" role="tabpanel">
- <div class="card rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-12">
- <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-8 pb-6 border-b resume-rule">
- <div>
- <h2 class="font-display text-3xl tracking-tight">Resume</h2>
- <p class="text-sm text-slate-500 mt-1">Latest copy</p>
- </div>
- <a href="assets/Amir-Katzir-Resume.pdf" target="_blank" rel="noopener" class="btn-secondary text-sm px-4 py-2 rounded-xl inline-flex shrink-0">PDF</a>
- </div>
-
- <div class="mb-8">
- <div class="section-label mb-3">Exams</div>
- <div class="grid sm:grid-cols-3 gap-3 text-sm">
- <div class="rounded-xl border border-slate-200 dark:border-slate-800 px-4 py-3">
- <div class="font-semibold">Exam P</div>
- <div class="text-slate-500">Passed May 2024</div>
- </div>
- <div class="rounded-xl border border-slate-200 dark:border-slate-800 px-4 py-3">
- <div class="font-semibold">Exam FM</div>
- <div class="text-slate-500">Passed Oct 2025</div>
- </div>
- <div class="rounded-xl border border-slate-200 dark:border-slate-800 px-4 py-3">
- <div class="font-semibold">Exam MAS-I</div>
- <div class="text-slate-500">Sitting May 2026</div>
- </div>
- </div>
- </div>
-
- <div class="mb-8">
- <div class="section-label mb-4">Work experience</div>
- <div class="space-y-6">
- <div>
- <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
- <h3 class="font-semibold text-lg">Actuarial Analyst · Next Insurance</h3>
- <span class="text-sm text-slate-500 shrink-0">Oct 2025 – Present</span>
- </div>
- <p class="text-sm text-slate-500 mb-2">Palo Alto, CA</p>
- <ul class="text-sm text-slate-600 dark:text-slate-400 space-y-1.5 list-disc pl-5">
- <li>Executed Workers’ Compensation and Commercial Property base rate filings across multiple jurisdictions.</li>
- <li>Automated multi-line reporting with SQL and Python; hosted collaborative monthly reports on Confluence via Jupyter.</li>
- </ul>
- </div>
- <div>
- <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
- <h3 class="font-semibold text-lg">Actuarial Intern · Next Insurance</h3>
- <span class="text-sm text-slate-500 shrink-0">Jun 2025 – Oct 2025</span>
- </div>
- <p class="text-sm text-slate-500 mb-2">Palo Alto, CA</p>
- <ul class="text-sm text-slate-600 dark:text-slate-400 space-y-1.5 list-disc pl-5">
- <li>Built a claims “source of truth” dashboard used widely for internal performance tracking.</li>
- <li>Created PL and Inland Marine monitoring dashboards integrating policy and claims data.</li>
- <li>Addressed regulatory objections using S&amp;P Global / Capital IQ statutory data.</li>
- </ul>
- </div>
- <div>
- <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
- <h3 class="font-semibold text-lg">Aon Early Careers Actuary Internship Program</h3>
- <span class="text-sm text-slate-500 shrink-0">Feb 2025 – Apr 2025</span>
- </div>
- <ul class="text-sm text-slate-600 dark:text-slate-400 space-y-1.5 list-disc pl-5 mt-2">
- <li>Medical vendor evaluations for self-insured plans; Excel projections of plan-paid claims and fees.</li>
- <li>Client-facing presentations with data-driven vendor recommendations.</li>
- </ul>
- </div>
- </div>
- </div>
-
- <div class="mb-8">
- <div class="section-label mb-4">UC Berkeley projects</div>
- <ul class="text-sm text-slate-600 dark:text-slate-400 space-y-2 list-disc pl-5">
- <li><strong class="text-slate-800 dark:text-slate-200">Insurance Corporation Financials</strong> - Excel tool for 9,500+ rows of insurance data; trend models and forecast accuracy.</li>
- <li><strong class="text-slate-800 dark:text-slate-200">California Fire Map</strong> - R/Shiny app for geospatial wildfire patterns (CAL FIRE API + shapefiles).</li>
- </ul>
- </div>
-
- <div class="mb-8">
- <div class="section-label mb-3">Education</div>
- <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
- <div>
- <div class="font-semibold text-lg">UC Berkeley</div>
- <div class="text-sm text-slate-600 dark:text-slate-400">B.A. Statistics · GPA 3.67</div>
- </div>
- <span class="text-sm text-slate-500">May 2025</span>
- </div>
- </div>
-
- <div>
- <div class="section-label mb-3">Skills</div>
- <div class="flex flex-wrap gap-2 text-sm">
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SQL</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Databricks</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">R</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Jupyter</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Quarto</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">GitHub</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Shiny</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Microsoft Office</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">LLMs / Prompting</span>
- <span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">English · Hebrew</span>
- </div>
- </div>
- </div>
- </div>
-
- </div>
- </div>
- </section>
-
- <!-- ===================== READER ===================== -->
- <section id="view-reader" class="hidden fade-in">
- <div class="max-w-xl mx-auto px-6 sm:px-8 lg:px-4">
- <button type="button" id="reader-back" onclick="closeReader()"
- class="mb-6 inline-flex items-center text-sm font-medium gap-x-2 text-slate-500 hover:text-slate-800 dark:hover:text-slate-200">
- ← Back
- </button>
- <div id="reader-meta" class="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs text-slate-500 mb-3 text-center"></div>
- <h1 id="reader-title" class="font-display text-3xl sm:text-4xl md:text-[2.6rem] tracking-tight leading-[1.15] mb-8 text-center font-extrabold"></h1>
- <div id="reader-body" class="prose-custom max-w-none mx-auto"></div>
- <div class="mt-12 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-center text-center">
- <button type="button" onclick="showView('home')" class="text-sm text-sky-700 dark:text-sky-400 font-medium">More posts →</button>
- <span class="hidden sm:inline text-slate-300">·</span>
- <button type="button" onclick="showView('consulting')" class="text-sm text-slate-500 hover:text-sky-600">College Consulting →</button>
- </div>
- </div>
- </section>
- </div>
+   <section id="view-reader" class="hidden fade-in">
+    <div class="measure">
+     <button type="button" id="reader-back" onclick="closeReader()">← Back</button>
+     <div id="reader-meta"></div>
+     <h1 id="reader-title"></h1>
+     <div id="reader-body" class="prose-custom"></div>
+     <div class="reader-foot">
+      <button type="button" onclick="showView('home')">More posts →</button>
+      <button type="button" onclick="showView('consulting')">College Consulting →</button>
+     </div>
+    </div>
+   </section>
+  </div>
  </main>
 
- <footer class="border-t border-slate-200 dark:border-slate-800 py-8 sm:py-10">
- <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col gap-5 sm:flex-row sm:justify-between sm:items-center">
- <div>
- <div class="font-semibold">Amir Katzir</div>
- <div class="text-sm text-slate-500 mt-0.5">Blog · College Consulting</div>
- </div>
- <div class="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-500">
- <button type="button" onclick="showView('home')" class="hover:text-sky-600">Home</button>
- <button type="button" onclick="showView('consulting')" class="hover:text-sky-600">College Consulting</button>
- <button type="button" onclick="showView('about')" class="hover:text-sky-600">About</button>
- <a href="https://github.com/KatzirAmir" target="_blank" rel="noopener" class="hover:text-sky-600">GitHub ↗</a>
- </div>
- <div class="text-xs text-slate-400">© <span id="year"></span> Amir Katzir</div>
- </div>
+ <footer class="site-footer">
+  <div class="footer-inner">
+   <div>
+    <div class="footer-name">Amir Katzir</div>
+    <div>Blog · College Consulting</div>
+   </div>
+   <div class="footer-links">
+    <button type="button" onclick="showView('home')">Home</button>
+    <button type="button" onclick="showView('consulting')">College Consulting</button>
+    <button type="button" onclick="showView('about')">About</button>
+    <a href="https://www.linkedin.com/in/amir-katzir" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/KatzirAmir" target="_blank" rel="noopener">GitHub ↗</a>
+   </div>
+   <div class="legal">© <span id="year"></span> Amir Katzir</div>
+  </div>
  </footer>
 
- <!-- Mobile drawer -->
- <div id="mobile-drawer" class="hidden fixed inset-0 z-[60]" role="dialog" aria-modal="true">
- <div class="absolute inset-0 bg-slate-900/50 backdrop-blur-sm" onclick="closeMobileDrawer()"></div>
- <div class="absolute right-0 top-0 h-full w-[min(19rem,90vw)] bg-white dark:bg-slate-950 border-l border-slate-200 dark:border-slate-800 p-5 shadow-lift flex flex-col overflow-y-auto">
- <div class="flex items-center justify-between mb-6">
- <div class="font-semibold text-lg">Menu</div>
- <button type="button" onclick="closeMobileDrawer()" class="w-9 h-9 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 text-lg leading-none" aria-label="Close menu">×</button>
- </div>
- <nav class="space-y-0.5 text-[15px] flex-1">
- <button type="button" onclick="showView('home');closeMobileDrawer()" class="block w-full text-left py-3 px-2 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-900">Home</button>
- <button type="button" onclick="showView('consulting');closeMobileDrawer()" class="block w-full text-left py-3 px-2 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-900">College Consulting</button>
- <button type="button" onclick="showView('about');closeMobileDrawer()" class="block w-full text-left py-3 px-2 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-900">About</button>
- </nav>
- </div>
+ <div id="mobile-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="drawer-backdrop" onclick="closeMobileDrawer()"></div>
+  <div class="drawer-panel">
+   <div class="drawer-top">
+    <strong>Menu</strong>
+    <button type="button" class="icon-btn" onclick="closeMobileDrawer()" aria-label="Close menu">×</button>
+   </div>
+   <nav>
+    <button type="button" onclick="showView('home');closeMobileDrawer()">Home</button>
+    <button type="button" onclick="showView('consulting');closeMobileDrawer()">College Consulting</button>
+    <button type="button" onclick="showView('about');closeMobileDrawer()">About</button>
+   </nav>
+  </div>
  </div>
 
  <script>
- const CONTACT_EMAIL = 'amir.katzir.email@gmail.com';
  const CALENDLY_URL = 'https://calendly.com/amir-katzir-email/15min';
  const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfz5crCMJiG4oHEZLbnzl8clBfOPikkrQ_5DbyNY6DR_mUbKA/viewform';
 
@@ -850,20 +1034,21 @@
 
  const POSTS = [
  {
- slug: 'a-different-path-to-college',
- title: 'A Different Path to College',
- date: '2026-06-14',
- tags: ['college', 'berkeley', 'career'],
- excerpt: 'Early graduation from Gunn, Foothill TAG sprint, strategic applications, UC Berkeley.',
- readTime: '7 min'
+  slug: 'a-different-path-to-college',
+  title: 'A Different Path to College',
+  date: '2026-06-14',
+  tags: ['college', 'berkeley', 'career'],
+  excerpt: 'Early graduation from Gunn, Foothill TAG sprint, strategic applications, UC Berkeley.',
+  readTime: '7 min',
+  featured: true
  },
  {
- slug: 'credit-cards',
-        title: 'Credit Card Optimization',
-        date: '2026-06-15',
-        tags: ['finance'],
-        excerpt: 'How I treat cashback like a game at 21: what is in my wallet now, how I started, and the setup I am aiming for.',
-        readTime: '4 min'
+  slug: 'credit-cards',
+  title: 'Credit Card Optimization',
+  date: '2026-06-15',
+  tags: ['finance'],
+  excerpt: 'How I treat cashback like a game at 21: what is in my wallet now, how I started, and the setup I am aiming for.',
+  readTime: '4 min'
  }
  ];
 
@@ -876,434 +1061,426 @@
  { slug: 'tag', title: 'What is TAG?', summary: 'Transfer Admission Guarantee, TAP, deadlines.', icon: '✅' },
  { slug: 'services', title: 'How sessions work', summary: 'Free 15-min intro, then optional working sessions.', icon: '🗓️' }
  ];
- // Featured under "My work" (not the free-resources grid)
  const EXTRA_GUIDES = [
  { slug: 'sample-plan', title: 'Sample plan package', summary: 'Workbook tabs and what a planning deliverable looks like.', icon: '📋' }
  ];
 
  let readerReturn = 'home';
  let currentFilterTag = null;
- let bookingReady = false;
- let aboutTab = 'dna'; // 'dna' | 'resume'
+ let aboutTab = 'dna';
  let markedReady = null;
 
  function findGuide(slug) {
- return GUIDES.find(x => x.slug === slug) || EXTRA_GUIDES.find(x => x.slug === slug);
+  return GUIDES.find(x => x.slug === slug) || EXTRA_GUIDES.find(x => x.slug === slug);
  }
 
- /** Load marked.js only when opening a post/guide (faster first paint). */
  function ensureMarked() {
- if (window.marked) {
- if (marked.setOptions) marked.setOptions({ gfm: true, breaks: false });
- return Promise.resolve();
- }
- if (markedReady) return markedReady;
- markedReady = new Promise((resolve, reject) => {
- const s = document.createElement('script');
- s.src = 'https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js';
- s.async = true;
- s.onload = () => {
- if (window.marked && marked.setOptions) marked.setOptions({ gfm: true, breaks: false });
- resolve();
- };
- s.onerror = () => reject(new Error('marked load failed'));
- document.head.appendChild(s);
- });
- return markedReady;
+  if (window.marked) {
+   if (marked.setOptions) marked.setOptions({ gfm: true, breaks: false });
+   return Promise.resolve();
+  }
+  if (markedReady) return markedReady;
+  markedReady = new Promise((resolve, reject) => {
+   const s = document.createElement('script');
+   s.src = 'https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js';
+   s.async = true;
+   s.onload = () => {
+    if (window.marked && marked.setOptions) marked.setOptions({ gfm: true, breaks: false });
+    resolve();
+   };
+   s.onerror = () => reject(new Error('marked load failed'));
+   document.head.appendChild(s);
+  });
+  return markedReady;
  }
 
  const DNA_APPEARANCE = [
- { icon: '👁️', title: 'Eye color', result: 'Likely blue or green', note: 'Points toward blue or green rather than brown.' },
- { icon: '💇', title: 'Hair color', result: 'Likely dark', note: 'Genetics lean dark for hair color.' },
- { icon: '〰️', title: 'Hair texture', result: 'Straight or wavy', note: 'More straight/wavy than curly.' },
- { icon: '✨', title: 'Freckles', result: 'Likely a lot', note: 'Higher odds of freckling.' },
- { icon: '🌤️', title: 'Skin pigmentation', result: 'Likely lighter', note: 'Leans lighter on the pigmentation report.' },
- { icon: '😊', title: 'Cheek dimples', result: 'Likely none', note: 'Probably no cheek dimples.' },
- { icon: '🦲', title: 'Bald spot / early loss', result: 'Likely none', note: 'No bald-spot or early-loss signal on the report.' },
- { icon: '✋', title: 'Finger length ratio', result: 'Ring finger longer', note: 'Ring finger likely longer than the index finger (2D:4D).' },
- { icon: '👶', title: 'Baby hair', result: 'Likely little', note: 'Likely little baby hair as a newborn (newborn hair report).' },
+  { icon: '👁️', title: 'Eye color', result: 'Likely blue or green', note: 'Points toward blue or green rather than brown.' },
+  { icon: '💇', title: 'Hair color', result: 'Likely dark', note: 'Genetics lean dark for hair color.' },
+  { icon: '〰️', title: 'Hair texture', result: 'Straight or wavy', note: 'More straight/wavy than curly.' },
+  { icon: '✨', title: 'Freckles', result: 'Likely a lot', note: 'Higher odds of freckling.' },
+  { icon: '🌤️', title: 'Skin pigmentation', result: 'Likely lighter', note: 'Leans lighter on the pigmentation report.' },
+  { icon: '😊', title: 'Cheek dimples', result: 'Likely none', note: 'Probably no cheek dimples.' },
+  { icon: '🦲', title: 'Bald spot / early loss', result: 'Likely none', note: 'No bald-spot or early-loss signal on the report.' },
+  { icon: '✋', title: 'Finger length ratio', result: 'Ring finger longer', note: 'Ring finger likely longer than the index finger (2D:4D).' },
+  { icon: '👶', title: 'Baby hair', result: 'Likely little', note: 'Likely little baby hair as a newborn (newborn hair report).' },
  ];
 
  const DNA_WELLNESS = [
- { icon: '☕', title: 'Caffeine', result: 'Likely consume more', note: 'Markers linked to drinking more caffeine.' },
- { icon: '🥛', title: 'Lactose', result: 'Likely tolerant', note: 'Looks lactose tolerant.' },
- { icon: '💪', title: 'Muscle composition', result: 'Power-athlete common', note: 'Same kind of variants you see a lot in power athletes.' },
- { icon: '😴', title: 'Deep sleep', result: 'More likely deep sleeper', note: 'Tilted toward being a deep sleeper.' },
- { icon: '🍺', title: 'Alcohol flush', result: 'Unlikely to flush', note: 'Alcohol flush reaction is unlikely.' },
- { icon: '🧂', title: 'Sweet vs salty', result: 'Prefers salty', note: 'Leans salty over sweet.' },
- { icon: '🍦', title: 'Ice cream flavor', result: '~50/50 vanilla or chocolate', note: 'Basically a coin flip between vanilla and chocolate.' },
- { icon: '🎵', title: 'Musical pitch', result: 'More likely can match pitch', note: 'More likely able to match a musical pitch.' },
- { icon: '🎤', title: 'Public speaking', result: 'Less likely to fear it', note: 'Less fear of public speaking than average on this report.' },
- { icon: '⏰', title: 'Wake-up time', result: '~9:02 am tendency', note: 'Natural wake-up clock lands around 9:02 am.' },
- { icon: '🦟', title: 'Mosquitoes', result: 'Bitten more often', note: 'Mosquito magnet, genetically speaking.' },
- { icon: '🎢', title: 'Motion sickness', result: 'More likely', note: 'Higher chance of motion sickness.' },
+  { icon: '☕', title: 'Caffeine', result: 'Likely consume more', note: 'Markers linked to drinking more caffeine.' },
+  { icon: '🥛', title: 'Lactose', result: 'Likely tolerant', note: 'Looks lactose tolerant.' },
+  { icon: '💪', title: 'Muscle composition', result: 'Power-athlete common', note: 'Same kind of variants you see a lot in power athletes.' },
+  { icon: '😴', title: 'Deep sleep', result: 'More likely deep sleeper', note: 'Tilted toward being a deep sleeper.' },
+  { icon: '🍺', title: 'Alcohol flush', result: 'Unlikely to flush', note: 'Alcohol flush reaction is unlikely.' },
+  { icon: '🧂', title: 'Sweet vs salty', result: 'Prefers salty', note: 'Leans salty over sweet.' },
+  { icon: '🍦', title: 'Ice cream flavor', result: '~50/50 vanilla or chocolate', note: 'Basically a coin flip between vanilla and chocolate.' },
+  { icon: '🎵', title: 'Musical pitch', result: 'More likely can match pitch', note: 'More likely able to match a musical pitch.' },
+  { icon: '🎤', title: 'Public speaking', result: 'Less likely to fear it', note: 'Less fear of public speaking than average on this report.' },
+  { icon: '⏰', title: 'Wake-up time', result: '~9:02 am tendency', note: 'Natural wake-up clock lands around 9:02 am.' },
+  { icon: '🦟', title: 'Mosquitoes', result: 'Bitten more often', note: 'Mosquito magnet, genetically speaking.' },
+  { icon: '🎢', title: 'Motion sickness', result: 'More likely', note: 'Higher chance of motion sickness.' },
  ];
 
  function applyTheme(theme) {
- document.documentElement.classList.toggle('dark', theme === 'dark');
- localStorage.setItem('theme', theme);
- const icon = document.getElementById('theme-icon');
- if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+  document.documentElement.classList.toggle('dark', theme === 'dark');
+  localStorage.setItem('theme', theme);
+  const icon = document.getElementById('theme-icon');
+  if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', theme === 'dark' ? '#141311' : '#f3efe8');
  }
  function toggleTheme() {
- applyTheme(document.documentElement.classList.contains('dark') ? 'light' : 'dark');
+  applyTheme(document.documentElement.classList.contains('dark') ? 'light' : 'dark');
  }
  function initTheme() {
- const saved = localStorage.getItem('theme');
- if (saved) applyTheme(saved);
- else applyTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const saved = localStorage.getItem('theme');
+  if (saved) applyTheme(saved);
+  else applyTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
  }
 
  function formatDate(iso) {
- try {
- return new Date(iso).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
- } catch (e) { return iso; }
+  try {
+   return new Date(iso + 'T00:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  } catch (e) { return iso; }
  }
 
  function setHash(view, sub) {
- if (sub) history.replaceState(null, '', '#' + view + '/' + sub);
- else history.replaceState(null, '', '#' + view);
+  if (sub) history.replaceState(null, '', '#' + view + '/' + sub);
+  else history.replaceState(null, '', '#' + view);
  }
 
  function showView(view) {
- VIEWS.forEach(v => {
- const el = document.getElementById('view-' + v);
- if (el) el.classList.add('hidden');
- });
- const target = document.getElementById('view-' + view);
- if (target) {
- target.classList.remove('hidden');
- target.classList.remove('fade-in');
- void target.offsetWidth;
- target.classList.add('fade-in');
- }
+  VIEWS.forEach(v => {
+   const el = document.getElementById('view-' + v);
+   if (el) el.classList.add('hidden');
+  });
+  const target = document.getElementById('view-' + view);
+  if (target) {
+   target.classList.remove('hidden');
+   target.classList.remove('fade-in');
+   void target.offsetWidth;
+   target.classList.add('fade-in');
+  }
 
- document.querySelectorAll('[data-nav]').forEach(btn => {
- btn.classList.toggle('nav-active', btn.getAttribute('data-nav') === view);
- });
+  document.querySelectorAll('[data-nav]').forEach(btn => {
+   btn.classList.toggle('nav-active', btn.getAttribute('data-nav') === view);
+  });
 
- if (view === 'home') {
- renderActiveTagFilters();
- filterPosts();
- }
- if (view === 'consulting') {
- renderGuidesGrid();
- setupBooking();
- }
- if (view === 'about') {
- renderDnaGrids();
- setAboutTab(aboutTab, false);
- }
+  if (view === 'home') {
+   renderActiveTagFilters();
+   filterPosts();
+  }
+  if (view === 'consulting') {
+   renderGuidesGrid();
+   setupBooking();
+  }
+  if (view === 'about') {
+   renderDnaGrids();
+   setAboutTab(aboutTab, false);
+  }
 
- if (view !== 'reader') setHash(view);
- window.scrollTo({ top: 0, behavior: 'smooth' });
- closeMobileDrawer();
+  if (view !== 'reader') setHash(view);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  closeMobileDrawer();
  }
 
  function scrollToBook(e) {
- if (e) e.preventDefault();
- showView('consulting');
- setTimeout(() => {
- document.getElementById('book')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
- }, 80);
+  if (e) e.preventDefault();
+  showView('consulting');
+  setTimeout(() => {
+   document.getElementById('book')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 80);
  }
 
  function setupBooking() {
- const formFrame = document.getElementById('google-form-iframe');
- const calFrame = document.getElementById('calendly-iframe');
- const formLink = document.getElementById('form-open-link');
- const calLink = document.getElementById('calendly-open-link');
- if (formLink) formLink.href = GOOGLE_FORM_URL;
- if (calLink) calLink.href = CALENDLY_URL;
- if (formFrame && !formFrame.src) {
- formFrame.src = GOOGLE_FORM_URL + (GOOGLE_FORM_URL.includes('?') ? '&' : '?') + 'embedded=true';
- }
- if (calFrame && !calFrame.src) {
- calFrame.src = CALENDLY_URL.replace(/\/?$/, '') +
- '?hide_gdpr_banner=1&background_color=ffffff&text_color=0f172a&primary_color=0284c7';
- }
- bookingReady = true;
+  const formFrame = document.getElementById('google-form-iframe');
+  const calFrame = document.getElementById('calendly-iframe');
+  const formLink = document.getElementById('form-open-link');
+  const calLink = document.getElementById('calendly-open-link');
+  if (formLink) formLink.href = GOOGLE_FORM_URL;
+  if (calLink) calLink.href = CALENDLY_URL;
+  if (formFrame && !formFrame.src) {
+   formFrame.src = GOOGLE_FORM_URL + (GOOGLE_FORM_URL.includes('?') ? '&' : '?') + 'embedded=true';
+  }
+  if (calFrame && !calFrame.src) {
+   calFrame.src = CALENDLY_URL.replace(/\/?$/, '') +
+    '?hide_gdpr_banner=1&background_color=fbf8f3&text_color=1c1915&primary_color=234237';
+  }
  }
 
- function setAboutTab(tab, animate) {
- aboutTab = tab === 'resume' ? 'resume' : 'dna';
- const pill = document.getElementById('segment-pill');
- document.querySelectorAll('[data-about-tab]').forEach(btn => {
- const on = btn.getAttribute('data-about-tab') === aboutTab;
- btn.classList.toggle('is-active', on);
- btn.setAttribute('aria-selected', on ? 'true' : 'false');
- });
- // Only the active panel is displayed so page height matches the white card (no grey tail)
- document.querySelectorAll('.about-panel').forEach(panel => {
- const on = panel.getAttribute('data-panel') === aboutTab;
- panel.classList.toggle('is-active', on);
- });
- if (pill) {
- pill.classList.toggle('on-resume', aboutTab === 'resume');
- pill.classList.remove('on-personality');
- }
+ function setAboutTab(tab) {
+  aboutTab = tab === 'resume' ? 'resume' : 'dna';
+  const pill = document.getElementById('segment-pill');
+  document.querySelectorAll('[data-about-tab]').forEach(btn => {
+   const on = btn.getAttribute('data-about-tab') === aboutTab;
+   btn.classList.toggle('is-active', on);
+   btn.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  document.querySelectorAll('.about-panel').forEach(panel => {
+   panel.classList.toggle('is-active', panel.getAttribute('data-panel') === aboutTab);
+  });
+  if (pill) pill.classList.toggle('on-resume', aboutTab === 'resume');
  }
 
  function traitCardHtml(t) {
- return `
- <button type="button" class="trait-chip rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-4 w-full" data-trait-toggle>
- <div class="flex items-start gap-3">
- <span class="text-xl leading-none shrink-0">${t.icon}</span>
- <div class="min-w-0 text-left">
- <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">${t.title}</div>
- <div class="font-semibold text-sm sm:text-[15px] mt-0.5 text-slate-900 dark:text-slate-100">${t.result}</div>
- <div class="trait-detail">${t.note}</div>
- </div>
- </div>
- </button>`;
+  return `
+  <button type="button" class="trait-chip" data-trait-toggle>
+   <div class="mini-kicker">${t.icon} ${t.title}</div>
+   <div style="font-weight:600;margin-top:0.2rem">${t.result}</div>
+   <div class="trait-detail">${t.note}</div>
+  </button>`;
  }
 
  function renderDnaGrids() {
- const a = document.getElementById('dna-trait-grid');
- const w = document.getElementById('dna-wellness-grid');
- if (a && !a.dataset.ready) {
- a.innerHTML = DNA_APPEARANCE.map(traitCardHtml).join('');
- a.dataset.ready = '1';
- }
- if (w && !w.dataset.ready) {
- w.innerHTML = DNA_WELLNESS.map(traitCardHtml).join('');
- w.dataset.ready = '1';
- }
- // trait toggles (event delegation once)
- if (!document.body.dataset.traitBound) {
- document.body.dataset.traitBound = '1';
- document.body.addEventListener('click', (e) => {
- const chip = e.target.closest('[data-trait-toggle]');
- if (!chip || !document.getElementById('view-about') || document.getElementById('view-about').classList.contains('hidden')) return;
- // only one open in same grid
- const parent = chip.parentElement;
- if (parent) {
- parent.querySelectorAll('[data-trait-toggle].is-open').forEach(el => {
- if (el !== chip) el.classList.remove('is-open');
- });
- }
- chip.classList.toggle('is-open');
- });
- }
+  const a = document.getElementById('dna-trait-grid');
+  const w = document.getElementById('dna-wellness-grid');
+  if (a && !a.dataset.ready) {
+   a.innerHTML = DNA_APPEARANCE.map(traitCardHtml).join('');
+   a.dataset.ready = '1';
+  }
+  if (w && !w.dataset.ready) {
+   w.innerHTML = DNA_WELLNESS.map(traitCardHtml).join('');
+   w.dataset.ready = '1';
+  }
+  if (!document.body.dataset.traitBound) {
+   document.body.dataset.traitBound = '1';
+   document.body.addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-trait-toggle]');
+    if (!chip || !document.getElementById('view-about') || document.getElementById('view-about').classList.contains('hidden')) return;
+    const parent = chip.parentElement;
+    if (parent) {
+     parent.querySelectorAll('[data-trait-toggle].is-open').forEach(el => {
+      if (el !== chip) el.classList.remove('is-open');
+     });
+    }
+    chip.classList.toggle('is-open');
+   });
+  }
  }
 
  function initAboutSwipe() {
- document.querySelectorAll('[data-about-tab]').forEach(btn => {
- btn.addEventListener('click', () => setAboutTab(btn.getAttribute('data-about-tab'), true));
- });
-
- const wrap = document.getElementById('about-swipe');
- if (!wrap) return;
- let startX = 0, startY = 0, tracking = false;
-
- wrap.addEventListener('touchstart', (e) => {
- const t = e.changedTouches[0];
- startX = t.clientX;
- startY = t.clientY;
- tracking = true;
- }, { passive: true });
-
- wrap.addEventListener('touchend', (e) => {
- if (!tracking) return;
- tracking = false;
- const t = e.changedTouches[0];
- const dx = t.clientX - startX;
- const dy = t.clientY - startY;
- if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy)) return;
- if (dx < 0) setAboutTab('resume', true);
- else setAboutTab('dna', true);
- }, { passive: true });
+  document.querySelectorAll('[data-about-tab]').forEach(btn => {
+   btn.addEventListener('click', () => setAboutTab(btn.getAttribute('data-about-tab')));
+  });
+  const wrap = document.getElementById('about-swipe');
+  if (!wrap) return;
+  let startX = 0, startY = 0, tracking = false;
+  wrap.addEventListener('touchstart', (e) => {
+   const t = e.changedTouches[0];
+   startX = t.clientX;
+   startY = t.clientY;
+   tracking = true;
+  }, { passive: true });
+  wrap.addEventListener('touchend', (e) => {
+   if (!tracking) return;
+   tracking = false;
+   const t = e.changedTouches[0];
+   const dx = t.clientX - startX;
+   const dy = t.clientY - startY;
+   if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy)) return;
+   if (dx < 0) setAboutTab('resume');
+   else setAboutTab('dna');
+  }, { passive: true });
  }
 
  function renderGuidesGrid() {
- const grid = document.getElementById('guides-grid');
- if (!grid) return;
- grid.innerHTML = '';
- GUIDES.forEach(g => {
- const card = document.createElement('button');
- card.type = 'button';
- card.className = 'card card-hover rounded-2xl p-5 sm:p-6 text-left w-full';
- card.innerHTML = `
- <div class="text-2xl mb-2">${g.icon}</div>
- <div class="font-semibold text-lg mb-1">${g.title}</div>
- <div class="text-sm text-slate-600 dark:text-slate-400">${g.summary}</div>
- <div class="text-sm font-semibold text-sky-700 dark:text-sky-400 mt-3">Read guide →</div>`;
- card.onclick = () => loadGuide(g.slug);
- grid.appendChild(card);
- });
+  const grid = document.getElementById('guides-grid');
+  if (!grid || grid.dataset.ready) return;
+  grid.innerHTML = '';
+  GUIDES.forEach(g => {
+   const card = document.createElement('button');
+   card.type = 'button';
+   card.className = 'guide-card';
+   card.innerHTML = `
+    <div class="kicker">${g.icon}</div>
+    <div class="guide-title">${g.title}</div>
+    <div class="guide-summary">${g.summary}</div>
+    <div class="guide-more">Read guide →</div>`;
+   card.onclick = () => loadGuide(g.slug);
+   grid.appendChild(card);
+  });
+  grid.dataset.ready = '1';
  }
 
  function getAllTags() {
- const set = new Set();
- POSTS.forEach(p => p.tags.forEach(t => set.add(t)));
- return Array.from(set).sort();
+  const set = new Set();
+  POSTS.forEach(p => p.tags.forEach(t => set.add(t)));
+  return Array.from(set).sort();
  }
 
  function filterPosts(forceTag) {
- const q = (document.getElementById('search-input')?.value || '').toLowerCase().trim();
- if (forceTag !== undefined && forceTag !== null) {
- currentFilterTag = currentFilterTag === forceTag ? null : forceTag;
- }
- const grid = document.getElementById('posts-grid');
- const noResults = document.getElementById('no-results');
- if (!grid) return;
- grid.innerHTML = '';
- const filtered = POSTS.filter(p => {
- const ms = !q || p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q);
- const mt = !currentFilterTag || p.tags.includes(currentFilterTag);
- return ms && mt;
- }).sort((a, b) => b.date.localeCompare(a.date));
+  const q = (document.getElementById('search-input')?.value || '').toLowerCase().trim();
+  if (forceTag !== undefined && forceTag !== null) {
+   currentFilterTag = currentFilterTag === forceTag ? null : forceTag;
+  }
+  const grid = document.getElementById('posts-grid');
+  const noResults = document.getElementById('no-results');
+  if (!grid) return;
+  grid.innerHTML = '';
+  const filtering = Boolean(q || currentFilterTag);
+  let filtered = POSTS.filter(p => {
+   const ms = !q || p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q);
+   const mt = !currentFilterTag || p.tags.includes(currentFilterTag);
+   return ms && mt;
+  });
+  if (!filtering) {
+   const featured = filtered.filter(p => p.featured);
+   const rest = filtered.filter(p => !p.featured).sort((a, b) => b.date.localeCompare(a.date));
+   filtered = featured.concat(rest);
+  } else {
+   filtered.sort((a, b) => b.date.localeCompare(a.date));
+  }
 
- if (!filtered.length) {
- noResults?.classList.remove('hidden');
- renderActiveTagFilters();
- return;
- }
- noResults?.classList.add('hidden');
- filtered.forEach(post => {
- const card = document.createElement('div');
- card.className = 'card card-hover rounded-2xl p-5 flex flex-col h-full cursor-pointer';
- card.innerHTML = `
- <div class="flex gap-1.5 mb-2 flex-wrap">
- ${post.tags.map(t => `<span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">${t}</span>`).join('')}
- </div>
- <div class="font-semibold text-lg mb-2">${post.title}</div>
- <div class="text-sm text-slate-600 dark:text-slate-400 flex-1">${post.excerpt}</div>
- <div class="text-xs text-slate-500 mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex justify-between">
- <span>${formatDate(post.date)}</span><span>${post.readTime}</span>
- </div>`;
- card.onclick = () => loadPost(post.slug);
- grid.appendChild(card);
- });
- renderActiveTagFilters();
+  if (!filtered.length) {
+   noResults?.classList.remove('hidden');
+   renderActiveTagFilters();
+   return;
+  }
+  noResults?.classList.add('hidden');
+  filtered.forEach(post => {
+   const row = document.createElement('button');
+   row.type = 'button';
+   row.className = 'post-row';
+   const kicker = post.featured && !filtering ? '<div class="post-kicker kicker">Featured</div>' : '';
+   row.innerHTML = `
+    ${kicker}
+    <h3>${post.title}</h3>
+    <p>${post.excerpt}</p>
+    <div class="post-meta"><span>${formatDate(post.date)}</span><span aria-hidden="true">·</span><span>${post.readTime}</span><span aria-hidden="true">·</span><span>${post.tags.join(' / ')}</span></div>`;
+   row.onclick = () => loadPost(post.slug);
+   grid.appendChild(row);
+  });
+  renderActiveTagFilters();
  }
 
  function renderActiveTagFilters() {
- const container = document.getElementById('tag-filters');
- if (!container) return;
- container.innerHTML = '';
- getAllTags().forEach(tag => {
- const btn = document.createElement('button');
- btn.type = 'button';
- const active = currentFilterTag === tag;
- btn.className = `text-xs px-3 py-1.5 rounded-full border font-medium ${active ? 'bg-sky-600 border-sky-600 text-white' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700'}`;
- btn.textContent = tag;
- btn.onclick = () => {
- const s = document.getElementById('search-input');
- if (s) s.value = '';
- filterPosts(tag);
- };
- container.appendChild(btn);
- });
+  const container = document.getElementById('tag-filters');
+  if (!container) return;
+  container.innerHTML = '';
+  getAllTags().forEach(tag => {
+   const btn = document.createElement('button');
+   btn.type = 'button';
+   btn.className = 'tag-btn' + (currentFilterTag === tag ? ' is-on' : '');
+   btn.textContent = tag;
+   btn.onclick = () => {
+    const s = document.getElementById('search-input');
+    if (s) s.value = '';
+    filterPosts(tag);
+   };
+   container.appendChild(btn);
+  });
  }
 
  async function openReader({ kind, slug, title, metaHtml, path }) {
- readerReturn = kind === 'post' ? 'home' : 'consulting';
- VIEWS.forEach(v => document.getElementById('view-' + v)?.classList.add('hidden'));
- document.getElementById('view-reader').classList.remove('hidden');
- document.getElementById('reader-meta').innerHTML = metaHtml || '';
- document.getElementById('reader-title').textContent = title || '';
- const bodyEl = document.getElementById('reader-body');
- bodyEl.innerHTML = '<div class="text-sm text-slate-400 py-6 font-sans">Loading…</div>';
- setHash(kind === 'post' ? 'post' : 'guide', slug);
- window.scrollTo({ top: 0, behavior: 'smooth' });
+  readerReturn = kind === 'post' ? 'home' : 'consulting';
+  VIEWS.forEach(v => document.getElementById('view-' + v)?.classList.add('hidden'));
+  document.getElementById('view-reader').classList.remove('hidden');
+  document.querySelectorAll('[data-nav]').forEach(btn => btn.classList.remove('nav-active'));
+  document.getElementById('reader-meta').innerHTML = metaHtml || '';
+  document.getElementById('reader-title').textContent = title || '';
+  const bodyEl = document.getElementById('reader-body');
+  bodyEl.innerHTML = '<div style="font-family:var(--sans);color:var(--faint);font-size:0.9rem">Loading…</div>';
+  setHash(kind === 'post' ? 'post' : 'guide', slug);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 
- try {
- await ensureMarked();
- const res = await fetch(path + (path.includes('?') ? '&' : '?') + 'v=20260720');
- if (!res.ok) throw new Error('load failed');
- let md = await res.text();
- md = md.replace(/^---[\s\S]*?---\s*/, '');
- md = md.replace(/^#\s+.+\n+/, '');
- bodyEl.innerHTML = marked.parse(md);
- bodyEl.querySelectorAll('a').forEach(a => {
- if (a.hostname && a.hostname !== location.hostname) {
- a.target = '_blank';
- a.rel = 'noopener';
- }
- });
- } catch (err) {
- bodyEl.innerHTML = `<div class="p-5 rounded-2xl bg-red-50 dark:bg-red-950/30 text-red-600 dark:text-red-300 text-sm font-sans">
- Could not load content. Serve over HTTP (not file://).<br><code>${path}</code></div>`;
- console.error(err);
- }
+  try {
+   await ensureMarked();
+   const res = await fetch(path + (path.includes('?') ? '&' : '?') + 'v=20260720');
+   if (!res.ok) throw new Error('load failed');
+   let md = await res.text();
+   md = md.replace(/^---[\s\S]*?---\s*/, '');
+   md = md.replace(/^#\s+.+\n+/, '');
+   bodyEl.innerHTML = marked.parse(md);
+   bodyEl.querySelectorAll('a').forEach(a => {
+    if (a.hostname && a.hostname !== location.hostname) {
+     a.target = '_blank';
+     a.rel = 'noopener';
+    }
+   });
+  } catch (err) {
+   bodyEl.innerHTML = `<div class="note">Could not load content. Serve over HTTP (not file://).<br><code>${path}</code></div>`;
+   console.error(err);
+  }
  }
 
  function loadPost(slug) {
- const post = POSTS.find(p => p.slug === slug);
- if (!post) return;
- openReader({
- kind: 'post',
- slug,
- title: post.title,
- metaHtml: `<span>${formatDate(post.date)}</span><span>·</span><span>${post.readTime}</span><span>·</span><span class="text-sky-600 dark:text-sky-400">${post.tags.join(' / ')}</span>`,
- path: `posts/${slug}/post.md`
- });
+  const post = POSTS.find(p => p.slug === slug);
+  if (!post) return;
+  openReader({
+   kind: 'post',
+   slug,
+   title: post.title,
+   metaHtml: `<span>${formatDate(post.date)}</span><span aria-hidden="true">·</span><span>${post.readTime}</span><span aria-hidden="true">·</span><span>${post.tags.join(' / ')}</span>`,
+   path: `posts/${slug}/post.md`
+  });
  }
 
  function loadGuide(slug) {
- const g = findGuide(slug);
- if (!g) return;
- openReader({
- kind: 'guide',
- slug,
- title: g.title,
- metaHtml: `<span class="text-sky-600 dark:text-sky-400">Guide</span><span>·</span><span>College Consulting</span>`,
- path: `guides/${slug}.md`
- });
+  const g = findGuide(slug);
+  if (!g) return;
+  openReader({
+   kind: 'guide',
+   slug,
+   title: g.title,
+   metaHtml: `<span>Guide</span><span aria-hidden="true">·</span><span>College Consulting</span>`,
+   path: `guides/${slug}.md`
+  });
  }
 
  function closeReader() {
- showView(readerReturn || 'home');
+  showView(readerReturn || 'home');
  }
 
  function openMobileDrawer() {
- document.getElementById('mobile-drawer').classList.remove('hidden');
- document.body.style.overflow = 'hidden';
+  document.getElementById('mobile-drawer').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
  }
  function closeMobileDrawer() {
- document.getElementById('mobile-drawer').classList.add('hidden');
- document.body.style.overflow = '';
+  const drawer = document.getElementById('mobile-drawer');
+  if (!drawer || drawer.classList.contains('hidden')) {
+   document.body.style.overflow = '';
+   return;
+  }
+  drawer.classList.add('hidden');
+  document.body.style.overflow = '';
  }
 
  function routeFromHash() {
- const raw = (location.hash || '#home').slice(1);
- const [head, sub] = raw.split('/');
- if (head === 'post' && sub) { loadPost(sub); return; }
- if (head === 'guide' && sub) { loadGuide(sub); return; }
- // legacy hashes
- if (['path', 'services', 'resources', 'contact', 'posts'].includes(head)) {
- if (head === 'posts') showView('home');
- else showView('consulting');
- return;
- }
- if (VIEWS.includes(head) && head !== 'reader') showView(head);
- else showView('home');
+  const raw = (location.hash || '#home').slice(1);
+  const [head, sub] = raw.split('/');
+  if (head === 'post' && sub) { loadPost(sub); return; }
+  if (head === 'guide' && sub) { loadGuide(sub); return; }
+  if (['path', 'services', 'resources', 'contact', 'posts'].includes(head)) {
+   if (head === 'posts') showView('home');
+   else showView('consulting');
+   return;
+  }
+  if (VIEWS.includes(head) && head !== 'reader') showView(head);
+  else showView('home');
  }
 
  function init() {
- initTheme();
- document.getElementById('year').textContent = new Date().getFullYear();
- document.getElementById('mobile-menu-btn')?.addEventListener('click', openMobileDrawer);
- initAboutSwipe();
- document.addEventListener('keydown', (e) => {
- if (e.key === 'Escape') {
- if (!document.getElementById('view-reader').classList.contains('hidden')) closeReader();
- else closeMobileDrawer();
- }
- if (e.key === '/' && document.activeElement === document.body) {
- e.preventDefault();
- showView('home');
- setTimeout(() => document.getElementById('search-input')?.focus(), 50);
- }
- // arrow keys on about
- if (!document.getElementById('view-about')?.classList.contains('hidden')) {
- if (e.key === 'ArrowRight') setAboutTab('resume', true);
- if (e.key === 'ArrowLeft') setAboutTab('dna', true);
- }
- });
- window.addEventListener('hashchange', routeFromHash);
- routeFromHash();
+  initTheme();
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('mobile-menu-btn')?.addEventListener('click', openMobileDrawer);
+  initAboutSwipe();
+  document.addEventListener('keydown', (e) => {
+   if (e.key === 'Escape') {
+    if (!document.getElementById('view-reader').classList.contains('hidden')) closeReader();
+    else closeMobileDrawer();
+   }
+   if (e.key === '/' && document.activeElement === document.body) {
+    e.preventDefault();
+    showView('home');
+    setTimeout(() => document.getElementById('search-input')?.focus(), 50);
+   }
+   if (!document.getElementById('view-about')?.classList.contains('hidden')) {
+    if (e.key === 'ArrowRight') setAboutTab('resume');
+    if (e.key === 'ArrowLeft') setAboutTab('dna');
+   }
+  });
+  window.addEventListener('hashchange', routeFromHash);
+  routeFromHash();
  }
 
  window.addEventListener('DOMContentLoaded', init);
