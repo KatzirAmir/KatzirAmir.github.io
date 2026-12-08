@@ -158,6 +158,83 @@
    font-size: 1.05rem;
    line-height: 1.55;
   }
+  .name-row {
+   display: flex;
+   align-items: center;
+   gap: 0.7rem;
+   flex-wrap: wrap;
+  }
+  .mark-pair {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.45rem;
+  }
+  .mark-pair img {
+   height: 1.9rem;
+   width: auto;
+   display: block;
+  }
+  .timeline {
+   list-style: none;
+   display: grid;
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+   gap: 0.75rem;
+   margin: 1.15rem 0 0;
+   padding: 0.7rem 0 0;
+   position: relative;
+  }
+  .timeline::before {
+   content: "";
+   position: absolute;
+   left: 0;
+   right: 0;
+   top: 0;
+   height: 1px;
+   background: var(--line);
+  }
+  .timeline li { position: relative; min-width: 0; }
+  .timeline li::before {
+   content: "";
+   position: absolute;
+   top: -0.7rem;
+   left: 0;
+   width: 0.42rem;
+   height: 0.42rem;
+   border-radius: 50%;
+   background: var(--ink);
+   transform: translateY(-50%);
+   box-shadow: 0 0 0 3px var(--bg);
+  }
+  .tl-name {
+   display: block;
+   font-size: 0.82rem;
+   font-weight: 600;
+   line-height: 1.3;
+  }
+  .tl-date {
+   display: block;
+   margin-top: 0.12rem;
+   font-size: 0.72rem;
+   color: var(--muted);
+   line-height: 1.3;
+  }
+  .skills-head {
+   display: flex;
+   align-items: center;
+   gap: 0.65rem;
+   margin-bottom: 0.8rem;
+  }
+  .skills-head .subhead { margin: 0; }
+  .tool-marks {
+   display: flex;
+   align-items: center;
+   gap: 0.4rem;
+  }
+  .tool-marks img {
+   width: 1.05rem;
+   height: 1.05rem;
+   display: block;
+  }
   .identity h1, .about-intro h1, .hero h1, #reader-title, .section-title {
    font-family: var(--serif);
    font-weight: 600;
@@ -673,9 +750,21 @@
      <div class="identity">
       <img class="avatar" src="https://github.com/KatzirAmir.png" alt="Amir Katzir" width="86" height="86">
       <div>
-       <h1>Amir Katzir</h1>
+       <div class="name-row">
+        <h1>Amir Katzir</h1>
+        <span class="mark-pair">
+         <img src="assets/marks/berkeley-seal.svg" alt="University of California, Berkeley" width="26" height="26">
+         <img src="assets/marks/next-n.svg" alt="Next Insurance" width="22" height="26">
+        </span>
+       </div>
        <p class="tagline">Analytics Engineer · Statistics Enthusiast · Cal '25</p>
        <p class="blurb">I'm Amir Katzir. I majored in Statistics at UC Berkeley, started as an actuary, pivoted to analytics engineering, and occasionally write blog posts.</p>
+       <ol class="timeline">
+        <li><span class="tl-name">Berkeley</span><span class="tl-date">May 2025</span></li>
+        <li><span class="tl-name">Actuarial analyst</span><span class="tl-date">Jun 2025 – Aug 2026</span></li>
+        <li><span class="tl-name">Analytics engineer</span><span class="tl-date">Sep 2026 – present</span></li>
+        <li><span class="tl-name">Writing</span></li>
+       </ol>
       </div>
      </div>
      <div class="writing-head">
@@ -790,7 +879,13 @@
      <img class="avatar" src="https://github.com/KatzirAmir.png" alt="Amir Katzir" width="86" height="86">
      <div class="about-copy">
       <div class="kicker">About</div>
-      <h1>Amir Katzir</h1>
+      <div class="name-row">
+       <h1>Amir Katzir</h1>
+       <span class="mark-pair">
+        <img src="assets/marks/berkeley-seal.svg" alt="University of California, Berkeley" width="26" height="26">
+        <img src="assets/marks/next-n.svg" alt="Next Insurance" width="22" height="26">
+       </span>
+      </div>
       <p class="tagline">Analytics Engineer · Statistics Enthusiast · Cal '25</p>
      </div>
     </div>
@@ -926,7 +1021,14 @@
         </div>
 
         <div>
-         <div class="kicker subhead">Skills</div>
+         <div class="skills-head">
+          <div class="kicker subhead">Skills</div>
+          <div class="tool-marks">
+           <img src="assets/marks/databricks.svg" alt="Databricks" width="16" height="18">
+           <img src="assets/marks/airflow.svg" alt="Apache Airflow" width="18" height="18">
+           <img src="assets/marks/python.svg" alt="Python" width="18" height="18">
+          </div>
+         </div>
          <ul class="plain-list">
           <li><strong>Data Engineering &amp; Cloud:</strong> Databricks, Apache Airflow, SQL, Data Modeling (Medallion Architecture), CI/CD, Data Quality &amp; Testing, ETL/ELT.</li>
           <li><strong>Programming &amp; Analytics:</strong> Python, R, Tableau, Jupyter Notebooks, Git / GitHub.</li>
