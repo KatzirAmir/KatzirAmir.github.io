@@ -562,9 +562,65 @@
   }
   .stat span { display: block; color: var(--muted); margin-top: 0.15rem; }
   .note { color: var(--faint); font-size: 0.8rem; line-height: 1.5; margin: 0.8rem 0 0; }
-  .qpadm { margin: 1rem 0 0; }
-  .qpadm img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 0.4rem; background: #fff; }
-  .qpadm figcaption { margin-top: 0.4rem; font-size: 0.8rem; color: var(--muted); line-height: 1.4; }
+  .qpadm { margin: 1.1rem 0 0; }
+  .qpadm-bar {
+   display: flex;
+   width: 100%;
+   height: 1.7rem;
+   border-radius: 0.25rem;
+   overflow: hidden;
+  }
+  .qpadm-bar span {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   min-width: 0;
+   color: #fff;
+   font-size: 0.72rem;
+   font-weight: 600;
+   line-height: 1;
+   white-space: nowrap;
+  }
+  .qpadm-bar .steppe { background: #c56a1a; }
+  .qpadm-bar .anatolian { background: #2f7d57; }
+  .qpadm-bar .whg { background: #2f5f9e; }
+  .qpadm-bar .zagros { background: #6d4b8a; }
+  .qpadm-bar .ana { background: #1c6e78; }
+  .qpadm-bar .whg, .qpadm-bar .ana { font-size: 0; }
+  .qpadm-key {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 0.35rem 0.9rem;
+   margin: 0.45rem 0 0;
+   font-size: 0.75rem;
+   color: var(--muted);
+  }
+  .qpadm-key i { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 2px; margin-right: 0.3rem; vertical-align: 0.05rem; }
+  .qpadm-cards {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 0.7rem;
+   margin-top: 0.8rem;
+  }
+  .qpadm-card {
+   border: 1px solid var(--line);
+   border-radius: 0.5rem;
+   padding: 0.7rem 0.75rem 0.8rem;
+   background: var(--bg);
+   min-width: 0;
+  }
+  .qpadm-card h3 {
+   margin: 0;
+   font-size: 0.92rem;
+   display: flex;
+   justify-content: space-between;
+   gap: 0.6rem;
+   align-items: baseline;
+  }
+  .qpadm-card h3 b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .qpadm-card .err { color: var(--muted); font-weight: 500; font-size: 0.78rem; }
+  .qpadm-card p { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.8rem; line-height: 1.45; }
+  .swatch { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 2px; margin-right: 0.35rem; vertical-align: 0.05rem; }
   .disclaimer { margin: 1.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--faint); font-size: 0.78rem; line-height: 1.5; }
   .job { margin-bottom: 1.25rem; }
   .job-top, .edu-top { display: flex; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; align-items: baseline; }
@@ -708,7 +764,7 @@
    .bar, .page, .footer-inner { width: min(var(--page), calc(100% - 4rem)); }
   }
   @media (max-width: 800px) {
-   .steps, .guide-grid, .work, .haplo-grid, .exam-grid, .ancestry-stats { grid-template-columns: 1fr; }
+   .steps, .guide-grid, .work, .haplo-grid, .exam-grid, .ancestry-stats, .qpadm-cards { grid-template-columns: 1fr; }
    .work { gap: 1.1rem; }
    .identity, .about-intro { align-items: flex-start; }
    .prose-custom { font-size: 1.0625rem; line-height: 1.62; }
@@ -933,9 +989,43 @@
            <div class="stat">W. Asian &amp; N. African<span>0.4%</span></div>
            <div class="stat">Unassigned<span>0.1%</span></div>
           </div>
-          <figure class="qpadm">
-           <img src="assets/qpadm-five-way.png" alt="Five-way qpAdm chart for a 23andMe genome" width="900" height="600">
-          </figure>
+          <div class="qpadm">
+           <div class="qpadm-bar" role="img" aria-label="qpAdm five-way model: Steppe Pastoralists 16.6%, Anatolian Neolithic Farmers 58.8%, Western Hunter-Gatherers 0.3%, Iranian Zagros Neolithic Farmers 21.7%, Ancient North African 2.6%">
+            <span class="steppe" style="width:16.6%">17%</span>
+            <span class="anatolian" style="width:58.8%">59%</span>
+            <span class="whg" style="width:0.3%" title="Western Hunter-Gatherers 0.3%"></span>
+            <span class="zagros" style="width:21.7%">22%</span>
+            <span class="ana" style="width:2.6%" title="Ancient North African 2.6%"></span>
+           </div>
+           <p class="qpadm-key"><span><i style="background:#2f5f9e"></i>Western Hunter-Gatherers 0.3%</span><span><i style="background:#1c6e78"></i>Ancient North African 2.6%</span></p>
+           <div class="qpadm-cards">
+            <article class="qpadm-card">
+             <h3><span><i class="swatch steppe" style="background:#c56a1a"></i>Steppe Pastoralists (Yamnaya)</span><b>16.6% <span class="err">±5.9%</span></b></h3>
+             <p>~3000–2500 BCE. Bronze Age Pontic-Caspian herders who spread Indo-European languages across Europe.</p>
+             <p>Trait legacy: taller stature, lighter hair and skin alleles, and the lactase persistence (LCT) trajectory (Irving-Pease 2024; Marnetto 2022).</p>
+            </article>
+            <article class="qpadm-card">
+             <h3><span><i class="swatch" style="background:#2f7d57"></i>Anatolian Neolithic Farmers</span><b>58.8% <span class="err">±5.1%</span></b></h3>
+             <p>~7000–5000 BCE. Early farmers from Anatolia (Barcın/Boncuklu) who brought agriculture into Europe.</p>
+             <p>Trait legacy: primary source of the European light-skin SLC24A5 allele; shorter stature and mood-trait enrichment (Irving-Pease 2024).</p>
+            </article>
+            <article class="qpadm-card">
+             <h3><span><i class="swatch" style="background:#2f5f9e"></i>Western Hunter-Gatherers</span><b>0.3% <span class="err">±3.9%</span></b></h3>
+             <p>~12,000–6000 BCE. Mesolithic European foragers (Loschbour, Villabruna, Cheddar Man).</p>
+             <p>Trait legacy: origin of the European blue-eye HERC2/OCA2 variant; enriched for metabolic, lipid, and T2D/AD alleles (Irving-Pease 2024).</p>
+            </article>
+            <article class="qpadm-card">
+             <h3><span><i class="swatch" style="background:#6d4b8a"></i>Iranian / Zagros Neolithic Farmers</span><b>21.7% <span class="err">±6.5%</span></b></h3>
+             <p>~8000–6500 BCE. Early Neolithic farmers and herders of the Zagros Mountains (Ganj Dareh) who spread into the Levant, Caucasus, Anatolia, and Eastern Mediterranean.</p>
+             <p>Trait legacy: accounts for about 15–25% of South Italian, Greek, and Ashkenazi ancestry, about 30–36% of Cypriot and Levantine ancestry, and about 50% of Iranian ancestry (Lazaridis 2022).</p>
+            </article>
+            <article class="qpadm-card">
+             <h3><span><i class="swatch" style="background:#1c6e78"></i>Ancient North African (Iberomaurusian / Taforalt)</span><b>2.6% <span class="err">±3.4%</span></b></h3>
+             <p>~15,000–11,000 BCE. Late Pleistocene North African foragers (Taforalt, Morocco), the deep indigenous Maghrebi and North African lineage.</p>
+             <p>Trait legacy: characteristically about 5–11% in modern Iberians (Olalde 2019), about 3–9% in South Italians, Ashkenazi Jews, and Levantines, and about 40–45% in Maghrebis.</p>
+            </article>
+           </div>
+          </div>
          </div>
         </div>
 
