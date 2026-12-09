@@ -8,8 +8,6 @@ summary: "What a planning deliverable looks like: tabs, screenshots, and how we 
 
 This is an example of the workbook-style plan I build with families. The sample path is real dual enrollment at Foothill (plus SJCC) into **UC Berkeley Statistics**, with **Economics** transfer prep tracked in parallel and **L&S** college rules used for graduation (first year of the CDSS transition).
 
-The file is intentionally simple: **black, tan, white, and blue headers only**, three tabs, no conditional formatting.
-
 **Download the sample workbook:** [Amir-College-Plan-Sample.xlsx](assets/sample-packages/Amir-College-Plan-Sample.xlsx)
 
 ---
@@ -80,15 +78,6 @@ Category is a plain dropdown (`Stats Major`, `IGETC`, `Multiple`, etc.) so you c
 
 ![Course plan excerpt by term](assets/sample-packages/screenshots/05-course-plan.png)
 
-Highlights from the sample sequence:
-
-| Phase | Examples | Why |
-|-------|----------|-----|
-| AP | US History, Physics 1, Stats, Env Sci | Bank GE / campus credit early |
-| Dual enrollment | MATH 1A–2B, ECON 1A/1B, ENGL, HUMN, PSYC | IGETC + major runway |
-| SJCC | **CIS 107** | Data 8 for Stats LD |
-| Berkeley | STAT 133/134/135 + electives + cluster | Finish the major |
-
 ---
 
 ## How a session uses this
@@ -100,15 +89,6 @@ Highlights from the sample sequence:
 5. **Handoff:** you keep the file; we update when grades post or plans change  
 
 This sample is a **finished** path (everything Done) so you can see the end state. A live client file usually mixes Done / Planned for upcoming terms.
-
----
-
-## Notes
-
-- Articulations are **year-specific**. We re-check [assist.org](https://assist.org/) for the terms you actually enroll.  
-- IGETC lists change; after Summer 2025 many colleges move to Cal-GETC (catalog rights matter).  
-- This is a planning aid, not official advising from Foothill, UC Berkeley, or ASSIST.  
-- Admission is never guaranteed.
 
 ---
 
