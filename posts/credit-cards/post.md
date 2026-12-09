@@ -28,7 +28,7 @@ I also have some older cards from Fidelity, Capital One, and a credit union. Rob
 
 I started early and mostly looked for cashback cards with solid sign-up bonuses and categories that matched what I actually spend on, like groceries and restaurants. The Capital One Savor was a good fit for that phase.
 
-Once you travel more, a lower-end travel card can make sense. I don't see much point in higher-end travel cards right now. Optimizing all those benefits gets complicated and can nudge you to spend on stuff you don't really need. The lower-end travel I recently got was the USBank Altitude Connect which gave me global data, 4 priority passes, and 4x on travel.
+Once you travel more, a lower-end travel card can make sense. I don't see much point in higher-end travel cards right now. Optimizing all those benefits gets complicated and can nudge you to spend on stuff you don't really need. The lower-end travel I recently got was the USBank Altitude Connect which gave me global data, 4 priority passes every year, and 4x on travel.
 
 ## My future card setup
 
