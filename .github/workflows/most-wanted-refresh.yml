@@ -1,4 +1,5 @@
 # Refreshes the Most Wanted shelf and republishes katziramir.github.io.
+# The header stamp reads last_shelved from the shelf JSON.
 # A push made with the Actions token does not start static.yml, so this job
 # deploys in the same run that updates the data.
 
