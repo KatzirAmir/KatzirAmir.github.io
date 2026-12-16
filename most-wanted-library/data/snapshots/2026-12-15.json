@@ -1,7 +1,7 @@
 {
   "schema": "shelf-snapshot/1",
   "date": "2026-12-15",
-  "fetched_at": "2026-12-15T02:49:04.824888-08:00",
+  "fetched_at": "2026-12-15T22:33:19.379553-08:00",
   "user_agent": "MostWantedLibrary/1.0 (Silicon Valley shelf study; +https://github.com/KatzirAmir/most-wanted-library)",
   "libraries": [
     {
@@ -12,19 +12,6 @@
       "items": [
         {
           "source": "libby",
-          "source_id": "8758839",
-          "title": "Cinder's Adventure",
-          "author": "Marissa Meyer",
-          "isbn": "9781250867827",
-          "format": "libby_ebook",
-          "genre": "Fiction",
-          "mood": "Speculative",
-          "copies_owned": 1,
-          "active_holds": 1,
-          "holds_basis": "queue"
-        },
-        {
-          "source": "libby",
           "source_id": "12361825",
           "title": "7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!, Volume 7",
           "author": "Touko Amekawa",
@@ -33,7 +20,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 1,
+          "active_holds": 2,
           "holds_basis": "queue"
         },
         {
@@ -46,7 +33,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 1,
+          "active_holds": 2,
           "holds_basis": "queue"
         },
         {
@@ -59,7 +46,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 1,
+          "active_holds": 3,
           "holds_basis": "queue"
         },
         {
@@ -72,7 +59,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 2,
+          "active_holds": 3,
           "holds_basis": "queue"
         },
         {
@@ -85,7 +72,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 2,
+          "active_holds": 3,
           "holds_basis": "queue"
         },
         {
@@ -98,7 +85,7 @@
           "genre": "Fiction",
           "mood": "Fantasy",
           "copies_owned": 1,
-          "active_holds": 4,
+          "active_holds": 5,
           "holds_basis": "queue"
         },
         {
@@ -111,20 +98,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 1,
-          "holds_basis": "queue"
-        },
-        {
-          "source": "libby",
-          "source_id": "12879308",
-          "title": "Akira Failing in Love, Volume 1",
-          "author": "Shinta Harekawa",
-          "isbn": "9781974764372",
-          "format": "libby_ebook",
-          "genre": "Fiction",
-          "mood": "Historical",
-          "copies_owned": 1,
-          "active_holds": 1,
+          "active_holds": 2,
           "holds_basis": "queue"
         },
         {
@@ -207,6 +181,19 @@
         },
         {
           "source": "libby",
+          "source_id": "12879321",
+          "title": "Magical Girl Dandelion, Volume 1",
+          "author": "Kaeru Mizuho",
+          "isbn": "9781974764280",
+          "format": "libby_ebook",
+          "genre": "Fiction",
+          "mood": "Literary",
+          "copies_owned": 1,
+          "active_holds": 1,
+          "holds_basis": "queue"
+        },
+        {
+          "source": "libby",
           "source_id": "12820673",
           "title": "Ichi the Witch, Volume 1",
           "author": "Osamu Nishi",
@@ -215,7 +202,7 @@
           "genre": "Fiction",
           "mood": "Fantasy",
           "copies_owned": 1,
-          "active_holds": 4,
+          "active_holds": 5,
           "holds_basis": "queue"
         },
         {
@@ -276,7 +263,7 @@
           "http_status": 200,
           "url": "https://thunder.api.overdrive.com/v2/libraries/ncdl/media?perPage=40&page=1&sort=mostpopular&format=ebook-overdrive",
           "body": {
-            "totalItems": 32843,
+            "totalItems": 32846,
             "sortOptions": [
               {
                 "isApplied": false,
@@ -351,7 +338,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 0,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -388,7 +375,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 2,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -420,7 +407,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 2,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -452,7 +439,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 3,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -484,7 +471,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 2,
+                "holdsCount": 3,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -516,7 +503,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 2,
+                "holdsCount": 3,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -721,7 +708,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 4,
+                "holdsCount": 5,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -788,7 +775,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 2,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -820,7 +807,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 0,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -1085,7 +1072,7 @@
                 },
                 "ownedCopies": 1,
                 "holdsCount": 0,
-                "availableCopies": 1,
+                "availableCopies": 0,
                 "formats": [
                   {
                     "id": "ebook-kindle",
@@ -1251,8 +1238,8 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 0,
-                "availableCopies": 1,
+                "holdsCount": 1,
+                "availableCopies": 0,
                 "formats": [
                   {
                     "id": "ebook-kindle",
@@ -1283,7 +1270,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 4,
+                "holdsCount": 5,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -1452,7 +1439,7 @@
                 },
                 "ownedCopies": 1,
                 "holdsCount": 0,
-                "availableCopies": 0,
+                "availableCopies": 1,
                 "formats": [
                   {
                     "id": "ebook-kindle",
@@ -1667,7 +1654,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 1,
+          "active_holds": 2,
           "holds_basis": "queue"
         },
         {
@@ -1706,7 +1693,7 @@
           "genre": "Fiction",
           "mood": "Memoir",
           "copies_owned": 1,
-          "active_holds": 2,
+          "active_holds": 1,
           "holds_basis": "queue"
         },
         {
@@ -1745,7 +1732,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 2,
-          "active_holds": 3,
+          "active_holds": 5,
           "holds_basis": "queue"
         },
         {
@@ -1758,7 +1745,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 1,
-          "active_holds": 4,
+          "active_holds": 5,
           "holds_basis": "queue"
         }
       ],
@@ -1767,7 +1754,7 @@
           "http_status": 200,
           "url": "https://thunder.api.overdrive.com/v2/libraries/santaclara/media?perPage=40&page=1&sort=mostpopular&format=ebook-overdrive",
           "body": {
-            "totalItems": 127362,
+            "totalItems": 127360,
             "sortOptions": [
               {
                 "isApplied": false,
@@ -1871,7 +1858,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 2,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -2226,7 +2213,7 @@
                 },
                 "ownedCopies": 1,
                 "holdsCount": 0,
-                "availableCopies": 1,
+                "availableCopies": 0,
                 "formats": [
                   {
                     "id": "ebook-kindle",
@@ -2869,7 +2856,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 2,
+                "holdsCount": 1,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -2989,8 +2976,8 @@
                 ],
                 "subjects": [
                   "Comic and Graphic Books",
-                  "Fiction",
-                  "Humor (Fiction)"
+                  "Humor (Fiction)",
+                  "Young Adult Fiction"
                 ]
               },
               {
@@ -3079,7 +3066,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 2,
-                "holdsCount": 3,
+                "holdsCount": 5,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -3116,7 +3103,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 4,
+                "holdsCount": 5,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -3168,7 +3155,7 @@
           "http_status": 200,
           "url": "https://thunder.api.overdrive.com/v2/libraries/sanjose/media?perPage=40&page=1&sort=mostpopular&format=ebook-overdrive",
           "body": {
-            "totalItems": 90304,
+            "totalItems": 90218,
             "sortOptions": [
               {
                 "isApplied": false,
@@ -3232,6 +3219,810 @@
               }
             ],
             "items": [
+              {
+                "id": "13943468",
+                "reserveId": "85c18f9d-8287-4ff0-ae5b-d13116e649ae",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 8",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 0,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974771264"
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Fiction"
+                ]
+              },
+              {
+                "id": "13376197",
+                "reserveId": "e18af687-2384-4468-b5f0-958867c4c880",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 7",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974768189"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "13081523",
+                "reserveId": "96a176b0-566a-406f-9e72-ebe8428d5011",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 6",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974767069"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12879334",
+                "reserveId": "1ee66b02-7d4a-4c35-9bf5-5eba67535ad4",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 5",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974764419"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12674234",
+                "reserveId": "3facaefc-788f-4eb4-857b-a81a4e79567c",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 4",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974763597"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12429210",
+                "reserveId": "c023ad9f-9740-42cd-9378-6d0ab86bca24",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 3",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974760312"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12198614",
+                "reserveId": "4a9d48f2-cecf-4700-8bb8-33953bb0e4d6",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 2",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974759514"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "11999370",
+                "reserveId": "f8dede76-d1d9-437c-a95f-4770486435d3",
+                "title": "Tsumiki Ogami's Not-So-Ordinary Life, Volume 1",
+                "subtitle": null,
+                "firstCreatorName": "Miyu Morishita",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781974757077"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12931652",
+                "reserveId": "3d271cdf-3bf1-4084-8f1c-5fb9e3c95103",
+                "title": "The Lodge",
+                "subtitle": null,
+                "firstCreatorName": "Natasha Preston",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798217028030"
+                  },
+                  {
+                    "id": "ebook-epub-adobe",
+                    "isbn": "9798217028030"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Suspense",
+                  "Thriller",
+                  "Young Adult Fiction",
+                  "Young Adult Literature"
+                ]
+              },
+              {
+                "id": "12908292",
+                "reserveId": "993025d6-8a30-46b1-969d-67c335587ff5",
+                "title": "The Dragon and the Dove",
+                "subtitle": null,
+                "firstCreatorName": "Catherine Doyle",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 0,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798347102693"
+                  },
+                  {
+                    "id": "ebook-epub-adobe",
+                    "isbn": "9798347102693"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Fantasy",
+                  "Romance",
+                  "Young Adult Fiction",
+                  "Young Adult Literature"
+                ]
+              },
+              {
+                "id": "3118883",
+                "reserveId": "b4ad66a7-2a85-47df-b55b-d56dab0e6624",
+                "title": "My Neighbor Seki, Volume 4",
+                "subtitle": null,
+                "firstCreatorName": "Takuma Morishige",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781941220665"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fiction"
+                ]
+              },
+              {
+                "id": "3118884",
+                "reserveId": "ba7b7d94-4118-4774-bb01-daaba5cdfe91",
+                "title": "My Neighbor Seki, Volume 5",
+                "subtitle": null,
+                "firstCreatorName": "Takuma Morishige",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781941220917"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fiction"
+                ]
+              },
+              {
+                "id": "2425322",
+                "reserveId": "a020dc07-21ee-4340-abbb-1b2dea64b182",
+                "title": "My Neighbor Seki, Volume 2",
+                "subtitle": null,
+                "firstCreatorName": "Takuma Morishige",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781941220641"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fiction"
+                ]
+              },
+              {
+                "id": "3118882",
+                "reserveId": "b2279978-62b0-41bf-ad7e-334261f79992",
+                "title": "My Neighbor Seki, Volume 3",
+                "subtitle": null,
+                "firstCreatorName": "Takuma Morishige",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781941220658"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fiction"
+                ]
+              },
+              {
+                "id": "3118886",
+                "reserveId": "48b3f118-8e4b-41a4-91f1-6216cac33c69",
+                "title": "My Neighbor Seki, Volume 7",
+                "subtitle": null,
+                "firstCreatorName": "Takuma Morishige",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781942993117"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "3118885",
+                "reserveId": "0b376a7b-e1fd-4ab8-aa34-bfc395380a38",
+                "title": "My Neighbor Seki, Volume 6",
+                "subtitle": null,
+                "firstCreatorName": "Takuma Morishige",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781941220924"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "13617737",
+                "reserveId": "94c9d66d-7d28-4a1d-b623-dc6af00e15e5",
+                "title": "A Teen's Guide to Engineering",
+                "subtitle": "Learning the Disciplines and Finding Your Passion",
+                "firstCreatorName": "Jim Gifford",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798887982618"
+                  },
+                  {
+                    "id": "ebook-epub-adobe",
+                    "isbn": "9798887982618"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Education",
+                  "Science",
+                  "Careers",
+                  "Young Adult Nonfiction"
+                ]
+              },
+              {
+                "id": "12931679",
+                "reserveId": "f6fb8269-78a2-46a5-9b70-94daa48807b4",
+                "title": "Veiled in Shadow",
+                "subtitle": null,
+                "firstCreatorName": "Liz Edelbrock",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798217117581"
+                  },
+                  {
+                    "id": "ebook-epub-adobe",
+                    "isbn": "9798217117581"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Fantasy",
+                  "Mystery",
+                  "Romance",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12928382",
+                "reserveId": "d5dfc4e4-ee77-49fa-a802-ba4729207794",
+                "title": "Crown & Captive",
+                "subtitle": null,
+                "firstCreatorName": "Kathleen Kitt",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 0,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798217111282"
+                  },
+                  {
+                    "id": "ebook-epub-adobe",
+                    "isbn": "9798217111282"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Fantasy",
+                  "Romance",
+                  "Young Adult Fiction",
+                  "Young Adult Literature"
+                ]
+              },
+              {
+                "id": "12564018",
+                "reserveId": "81ee5735-3951-4dad-9c2b-05b709aa712e",
+                "title": "Daemons of the Shadow Realm, Volume 11",
+                "subtitle": null,
+                "firstCreatorName": "Hiromu Arakawa",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 0,
+                "formats": [
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9781646099801"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12065500",
+                "reserveId": "e03232ad-5e47-46d8-adca-4561912c9101",
+                "title": "Brave New Girls",
+                "subtitle": "Tales of Girls Who Invent and Imagine",
+                "firstCreatorName": "Mary Fan",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798231637874"
+                  },
+                  {
+                    "id": "ebook-epub-adobe",
+                    "isbn": "9798231637874"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Science Fiction",
+                  "Short Stories",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "12004375",
+                "reserveId": "dd60cfe1-fa99-4f2d-87e2-e40fc5ffbafe",
+                "title": "Tidespeaker",
+                "subtitle": null,
+                "firstCreatorName": "Sadie Turner",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798217024247"
+                  },
+                  {
+                    "id": "ebook-epub-adobe",
+                    "isbn": "9798217024247"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Fantasy",
+                  "Mystery",
+                  "Romance",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "11288013",
+                "reserveId": "70dbdd5e-9cbe-4463-bd49-fe9d41c1b8b4",
+                "title": "Eden of Witches Volume 1",
+                "subtitle": null,
+                "firstCreatorName": "Yumeji",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798887074603"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Science Fiction",
+                  "Young Adult Fiction"
+                ]
+              },
+              {
+                "id": "11217246",
+                "reserveId": "4ac47180-f724-4380-974d-27c9d8628f19",
+                "title": "Eden of Witches Volume 2",
+                "subtitle": null,
+                "firstCreatorName": "Yumeji",
+                "type": {
+                  "id": "ebook",
+                  "name": "eBook"
+                },
+                "ownedCopies": 1,
+                "holdsCount": 0,
+                "availableCopies": 1,
+                "formats": [
+                  {
+                    "id": "ebook-kindle",
+                    "isbn": null
+                  },
+                  {
+                    "id": "ebook-overdrive",
+                    "isbn": "9798887075006"
+                  },
+                  {
+                    "id": "ebook-kobo",
+                    "isbn": null
+                  }
+                ],
+                "subjects": [
+                  "Comic and Graphic Books",
+                  "Fantasy",
+                  "Science Fiction",
+                  "Young Adult Fiction"
+                ]
+              },
               {
                 "id": "5970796",
                 "reserveId": "b675aa1c-5a60-424b-81ed-58759550b104",
@@ -3811,885 +4602,6 @@
                   "Fiction",
                   "Romance"
                 ]
-              },
-              {
-                "id": "4639644",
-                "reserveId": "4a1d33cc-9679-4c47-87c0-f15f0bc995bf",
-                "title": "One Wish",
-                "subtitle": "A Christmas Story",
-                "firstCreatorName": "Jodi Thomas",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420150117"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420150117"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Western",
-                  "Historical Fiction"
-                ]
-              },
-              {
-                "id": "4128243",
-                "reserveId": "8d915b41-7ddf-4af0-b690-afa3f338611d",
-                "title": "Home to Wind River",
-                "subtitle": null,
-                "firstCreatorName": "Lindsay McKenna",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420147513"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420147513"
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Suspense",
-                  "Western"
-                ]
-              },
-              {
-                "id": "3265852",
-                "reserveId": "dd596dad-304e-447b-9d6d-2a862585a6fe",
-                "title": "The Inn at Blue Hollow Falls",
-                "subtitle": null,
-                "firstCreatorName": "Donna Kauffman",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420146707"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420146707"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance",
-                  "Short Stories"
-                ]
-              },
-              {
-                "id": "6004799",
-                "reserveId": "2b1cc9a9-0d49-43ca-a58f-6d230ebbcba2",
-                "title": "Mistletoe Cowboy",
-                "subtitle": null,
-                "firstCreatorName": "Diana Palmer",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420153484"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420153484"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance",
-                  "Western"
-                ]
-              },
-              {
-                "id": "582464",
-                "reserveId": "edd130d0-c277-411a-ab3e-96837affa93a",
-                "title": "Trace of Fever",
-                "subtitle": null,
-                "firstCreatorName": "Lori Foster",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": "9781459205307"
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781459205307"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781459205307"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": "9781459205307"
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance"
-                ]
-              },
-              {
-                "id": "3594674",
-                "reserveId": "48bae0b1-b117-4b72-b0da-69eb49d37a01",
-                "title": "Highland Conquest",
-                "subtitle": null,
-                "firstCreatorName": "Alyson McLayne",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781492654544"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781492654544"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Historical Fiction"
-                ]
-              },
-              {
-                "id": "2860560",
-                "reserveId": "feba9073-59a5-4ccd-a3b5-e7cae33f028e",
-                "title": "Reckless in Texas",
-                "subtitle": null,
-                "firstCreatorName": "Kari Lynn Dell",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781492631958"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781492631958"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance",
-                  "Western"
-                ]
-              },
-              {
-                "id": "1401089",
-                "reserveId": "5f518788-f2fd-4ab8-966d-60a042490db0",
-                "title": "Merry and Bright",
-                "subtitle": null,
-                "firstCreatorName": "Jill Shalvis",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420134179"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420134179"
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance"
-                ]
-              },
-              {
-                "id": "4243827",
-                "reserveId": "5d55a71f-bd5e-43e9-8f2e-f1835aad9abe",
-                "title": "Beyond Risk",
-                "subtitle": null,
-                "firstCreatorName": "Connie Mann",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781492672562"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781492672562"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Suspense"
-                ]
-              },
-              {
-                "id": "2518083",
-                "reserveId": "ccfdf3a6-2874-4f2b-8335-4c75eeeda627",
-                "title": "In the Company of Wolves",
-                "subtitle": null,
-                "firstCreatorName": "Paige Tyler",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781492608547"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781492608547"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fantasy",
-                  "Fiction",
-                  "Romance",
-                  "Suspense"
-                ]
-              },
-              {
-                "id": "271374",
-                "reserveId": "ec26a9dd-ab25-41f1-9196-43f10bc0700e",
-                "title": "The Mane Event",
-                "subtitle": null,
-                "firstCreatorName": "Shelly Laurenston",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9780758248800"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9780758248800"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fantasy",
-                  "Fiction",
-                  "Romance",
-                  "Humor (Fiction)"
-                ]
-              },
-              {
-                "id": "6005019",
-                "reserveId": "6549374d-381c-4ae1-b18f-895abd497664",
-                "title": "Strength Under Fire",
-                "subtitle": null,
-                "firstCreatorName": "Lindsay McKenna",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420150889"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420150889"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Suspense",
-                  "Western"
-                ]
-              },
-              {
-                "id": "2254153",
-                "reserveId": "6150dbdd-2cac-490f-badd-e3f7ae6c3e3a",
-                "title": "Wolf Trouble",
-                "subtitle": null,
-                "firstCreatorName": "Paige Tyler",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781492608516"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781492608516"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fantasy",
-                  "Fiction",
-                  "Romance",
-                  "Suspense"
-                ]
-              },
-              {
-                "id": "4501321",
-                "reserveId": "9795c261-2827-493d-950a-0a9f213a00ba",
-                "title": "Dearly Beloved",
-                "subtitle": null,
-                "firstCreatorName": "Mary Jo Putney",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420148190"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420148190"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance",
-                  "Historical Fiction"
-                ]
-              },
-              {
-                "id": "1979561",
-                "reserveId": "39fb7354-c6d7-4d7a-b4dd-bfe796115cd1",
-                "title": "Seasons of Her Life",
-                "subtitle": null,
-                "firstCreatorName": "Fern Michaels",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781601830715"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781601830715"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance"
-                ]
-              },
-              {
-                "id": "5762543",
-                "reserveId": "e38fb9a3-9b9e-4e53-831c-57f09ae6a467",
-                "title": "The Christmas Stocking",
-                "subtitle": null,
-                "firstCreatorName": "Fern Michaels",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420152906"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420152906"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance",
-                  "Short Stories"
-                ]
-              },
-              {
-                "id": "4067083",
-                "reserveId": "d9cbf700-8972-4ef4-8073-282eb8d9be25",
-                "title": "Highland Betrayal",
-                "subtitle": null,
-                "firstCreatorName": "Alyson McLayne",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781492654575"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781492654575"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Historical Fiction"
-                ]
-              },
-              {
-                "id": "5740077",
-                "reserveId": "ef40bc9e-51dc-49e8-b348-cf6803a581fc",
-                "title": "The Rancher's Wedding",
-                "subtitle": null,
-                "firstCreatorName": "Diana Palmer",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420153651"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420153651"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Western"
-                ]
-              },
-              {
-                "id": "2012354",
-                "reserveId": "47bc38a7-eda4-46bd-af6e-1b1ef5876a30",
-                "title": "Be Afraid",
-                "subtitle": null,
-                "firstCreatorName": "Mary Burton",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420132144"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420132144"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Suspense",
-                  "Thriller"
-                ]
-              },
-              {
-                "id": "2405340",
-                "reserveId": "8ec7d761-fa97-4fb3-9d28-ee74b392997e",
-                "title": "The Undoing",
-                "subtitle": null,
-                "firstCreatorName": "Shelly Laurenston",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781617735103"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781617735103"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fantasy",
-                  "Fiction",
-                  "Romance"
-                ]
-              },
-              {
-                "id": "3295368",
-                "reserveId": "33af8847-fc38-450f-ae2b-34372fc8ec27",
-                "title": "A Hope Divided",
-                "subtitle": null,
-                "firstCreatorName": "Alyssa Cole",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781496707475"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781496707475"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "African American Fiction",
-                  "Romance",
-                  "Historical Fiction"
-                ]
-              },
-              {
-                "id": "2217381",
-                "reserveId": "58ee2f41-fe11-4677-a2b1-4586334d1bbe",
-                "title": "Texas True",
-                "subtitle": null,
-                "firstCreatorName": "Janet Dailey",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420133752"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420133752"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Romance",
-                  "Suspense",
-                  "Western"
-                ]
-              },
-              {
-                "id": "3225020",
-                "reserveId": "8b366a14-dae3-4c28-bb54-29953cf6bedc",
-                "title": "Christmas with My Cowboy",
-                "subtitle": null,
-                "firstCreatorName": "Diana Palmer",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781420144703"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781420144703"
-                  }
-                ],
-                "subjects": [
-                  "Fiction",
-                  "Literature",
-                  "Romance",
-                  "Western"
-                ]
-              },
-              {
-                "id": "3144015",
-                "reserveId": "f714bce9-e75f-4a66-a439-89a829de11e3",
-                "title": "Highland Dragon Warrior",
-                "subtitle": null,
-                "firstCreatorName": "Isabel Cooper",
-                "type": {
-                  "id": "ebook",
-                  "name": "eBook"
-                },
-                "ownedCopies": null,
-                "holdsCount": 0,
-                "availableCopies": null,
-                "formats": [
-                  {
-                    "id": "ebook-kindle",
-                    "isbn": null
-                  },
-                  {
-                    "id": "ebook-overdrive",
-                    "isbn": "9781492632047"
-                  },
-                  {
-                    "id": "ebook-epub-adobe",
-                    "isbn": "9781492632047"
-                  },
-                  {
-                    "id": "ebook-kobo",
-                    "isbn": null
-                  }
-                ],
-                "subjects": [
-                  "Fantasy",
-                  "Fiction",
-                  "Romance",
-                  "Historical Fiction"
-                ]
               }
             ]
           }
@@ -4723,7 +4635,7 @@
           "genre": "Fiction",
           "mood": "Literary",
           "copies_owned": 3,
-          "active_holds": 13,
+          "active_holds": 14,
           "holds_basis": "queue"
         },
         {
@@ -4910,6 +4822,19 @@
         },
         {
           "source": "libby",
+          "source_id": "11598025",
+          "title": "The Steps",
+          "author": "Sylvester Stallone",
+          "isbn": "9780063443884",
+          "format": "libby_ebook",
+          "genre": "Fiction",
+          "mood": "Memoir",
+          "copies_owned": 1,
+          "active_holds": 1,
+          "holds_basis": "queue"
+        },
+        {
+          "source": "libby",
           "source_id": "12845196",
           "title": "Seriously, Celia?",
           "author": "Terri Libenson",
@@ -4957,7 +4882,7 @@
           "genre": "Fiction",
           "mood": "Historical",
           "copies_owned": 1,
-          "active_holds": 1,
+          "active_holds": 2,
           "holds_basis": "queue"
         },
         {
@@ -4979,19 +4904,6 @@
           "title": "That Night",
           "author": "Gillian McAllister",
           "isbn": "9780063488946",
-          "format": "libby_ebook",
-          "genre": "Fiction",
-          "mood": "Thriller",
-          "copies_owned": 1,
-          "active_holds": 1,
-          "holds_basis": "queue"
-        },
-        {
-          "source": "libby",
-          "source_id": "12845133",
-          "title": "Framed",
-          "author": "Karina Evans",
-          "isbn": "9780063282537",
           "format": "libby_ebook",
           "genre": "Fiction",
           "mood": "Thriller",
@@ -5106,7 +5018,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 3,
-                "holdsCount": 13,
+                "holdsCount": 14,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -5820,7 +5732,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 0,
+                "holdsCount": 1,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -6006,7 +5918,7 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
+                "holdsCount": 2,
                 "availableCopies": 0,
                 "formats": [
                   {
@@ -6231,7 +6143,7 @@
                 },
                 "ownedCopies": 1,
                 "holdsCount": 0,
-                "availableCopies": 1,
+                "availableCopies": 0,
                 "formats": [
                   {
                     "id": "ebook-kindle",
@@ -6268,8 +6180,8 @@
                   "name": "eBook"
                 },
                 "ownedCopies": 1,
-                "holdsCount": 1,
-                "availableCopies": 0,
+                "holdsCount": 0,
+                "availableCopies": 1,
                 "formats": [
                   {
                     "id": "ebook-kindle",
@@ -6406,7 +6318,7 @@
                 },
                 "ownedCopies": 1,
                 "holdsCount": 0,
-                "availableCopies": 1,
+                "availableCopies": 0,
                 "formats": [
                   {
                     "id": "ebook-kindle",
@@ -8001,7 +7913,7 @@
                 },
                 "ownedCopies": 1,
                 "holdsCount": 0,
-                "availableCopies": 1,
+                "availableCopies": 0,
                 "formats": [
                   {
                     "id": "ebook-kindle",
