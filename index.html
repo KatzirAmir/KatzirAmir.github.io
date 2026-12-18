@@ -258,6 +258,28 @@
   }
   .dek { margin: 0.45rem 0 0; color: var(--muted); font-size: 1.05rem; line-height: 1.55; }
 
+  .projects-head { padding: clamp(2rem, 5vw, 4rem) 0 1.65rem; }
+  .projects-head h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.08; }
+  .project-list { margin: 0; padding: 0; list-style: none; border-bottom: 1px solid var(--line); }
+  .project-list li { border-top: 1px solid var(--line); }
+  .project-link {
+   display: grid;
+   grid-template-columns: minmax(0, 1fr) auto;
+   align-items: center;
+   gap: 1rem;
+   padding: 1.1rem 0;
+   color: var(--ink);
+   text-decoration: none;
+  }
+  .project-link h2 {
+   margin: 0.2rem 0 0;
+   font: 600 1.42rem/1.2 var(--serif);
+   letter-spacing: -0.025em;
+  }
+  .project-link p { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.94rem; line-height: 1.5; }
+  .project-arrow { color: var(--accent); font-size: 1.2rem; }
+  .project-link:hover h2 { text-decoration: underline; text-underline-offset: 0.18em; }
+
   .filters {
    display: flex;
    flex-wrap: wrap;
@@ -788,6 +810,7 @@
    </button>
    <nav class="desktop-nav" aria-label="Primary">
     <button type="button" onclick="showView('home')" data-nav="home" class="nav-link">Home</button>
+    <button type="button" onclick="showView('projects', true)" data-nav="projects" class="nav-link">Projects</button>
     <button type="button" onclick="showView('consulting')" data-nav="consulting" class="nav-link">College Consulting</button>
     <button type="button" onclick="showView('about')" data-nav="about" class="nav-link">About</button>
    </nav>
@@ -828,6 +851,47 @@
      </div>
      <div id="posts-grid" class="post-list"></div>
      <div id="no-results" class="empty hidden">No posts match.</div>
+    </div>
+   </section>
+
+   <section id="view-projects" class="hidden fade-in" aria-labelledby="projects-title">
+    <div class="measure">
+     <header class="projects-head">
+      <h1 id="projects-title" class="serif" tabindex="-1">Projects</h1>
+      <p class="dek">Dashboards, data experiments, and tools I’ve built.</p>
+     </header>
+     <ul class="project-list" role="list">
+      <li>
+       <a class="project-link" href="https://katziramir.github.io/sql-practice/">
+        <div>
+         <span class="kicker">Learning tool</span>
+         <h2>SQL Practice</h2>
+         <p>Databricks SQL drills for marketing analytics, with a syntax guide and an in-browser workbench.</p>
+        </div>
+        <span class="project-arrow" aria-hidden="true">↗</span>
+       </a>
+      </li>
+      <li>
+       <a class="project-link" href="https://katziramir.github.io/northwind-portfolio/">
+        <div>
+         <span class="kicker">Analytics dashboard</span>
+         <h2>Northwind Portfolio</h2>
+         <p>A fictional commercial insurance dashboard covering quote conversion, premiums, losses, and customer geography.</p>
+        </div>
+        <span class="project-arrow" aria-hidden="true">↗</span>
+       </a>
+      </li>
+      <li>
+       <a class="project-link" href="https://katziramir.github.io/most-wanted-library/">
+        <div>
+         <span class="kicker">Data publication</span>
+         <h2>Most Wanted at the Library</h2>
+         <p>What readers are waiting for on Libby and on the shelf across Silicon Valley library systems.</p>
+        </div>
+        <span class="project-arrow" aria-hidden="true">↗</span>
+       </a>
+      </li>
+     </ul>
     </div>
    </section>
 
@@ -1119,6 +1183,7 @@
    </div>
    <div class="footer-links">
     <button type="button" onclick="showView('home')">Home</button>
+    <button type="button" onclick="showView('projects', true)">Projects</button>
     <button type="button" onclick="showView('consulting')">College Consulting</button>
     <button type="button" onclick="showView('about')">About</button>
     <a href="https://www.linkedin.com/in/amir-katzir" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -1137,6 +1202,7 @@
    </div>
    <nav>
     <button type="button" onclick="showView('home');closeMobileDrawer()">Home</button>
+    <button type="button" onclick="showView('projects', true)">Projects</button>
     <button type="button" onclick="showView('consulting');closeMobileDrawer()">College Consulting</button>
     <button type="button" onclick="showView('about');closeMobileDrawer()">About</button>
    </nav>
@@ -1147,7 +1213,7 @@
  const CALENDLY_URL = 'https://calendly.com/amir-katzir-email/15min';
  const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfz5crCMJiG4oHEZLbnzl8clBfOPikkrQ_5DbyNY6DR_mUbKA/viewform';
 
- const VIEWS = ['home', 'consulting', 'about', 'reader'];
+ const VIEWS = ['home', 'projects', 'consulting', 'about', 'reader'];
 
  const POSTS = [
  {
@@ -1257,7 +1323,16 @@
   else history.replaceState(null, '', '#' + view);
  }
 
- function showView(view) {
+ function markNavigation(view) {
+  document.querySelectorAll('[data-nav]').forEach(btn => {
+   const active = btn.getAttribute('data-nav') === view;
+   btn.classList.toggle('nav-active', active);
+   if (active) btn.setAttribute('aria-current', 'page');
+   else btn.removeAttribute('aria-current');
+  });
+ }
+
+ function showView(view, focusHeading = false) {
   VIEWS.forEach(v => {
    const el = document.getElementById('view-' + v);
    if (el) el.classList.add('hidden');
@@ -1270,9 +1345,7 @@
    target.classList.add('fade-in');
   }
 
-  document.querySelectorAll('[data-nav]').forEach(btn => {
-   btn.classList.toggle('nav-active', btn.getAttribute('data-nav') === view);
-  });
+  markNavigation(view);
 
   if (view === 'home') {
    renderActiveTagFilters();
@@ -1290,6 +1363,7 @@
   if (view !== 'reader') setHash(view);
   window.scrollTo({ top: 0, behavior: 'smooth' });
   closeMobileDrawer();
+  if (focusHeading) target?.querySelector('h1')?.focus({ preventScroll: true });
  }
 
  function scrollToBook(e) {
@@ -1483,7 +1557,7 @@
   readerReturn = kind === 'post' ? 'home' : 'consulting';
   VIEWS.forEach(v => document.getElementById('view-' + v)?.classList.add('hidden'));
   document.getElementById('view-reader').classList.remove('hidden');
-  document.querySelectorAll('[data-nav]').forEach(btn => btn.classList.remove('nav-active'));
+  markNavigation('reader');
   document.getElementById('reader-meta').innerHTML = metaHtml || '';
   document.getElementById('reader-title').textContent = title || '';
   const bodyEl = document.getElementById('reader-body');
